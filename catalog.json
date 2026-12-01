@@ -1,8 +1,8 @@
-{
-    "CatalogVersion":  "2026.11.02.1",
-    "ClientLatestVersion":  "2.3.3",
+﻿{
+    "CatalogVersion":  "2026.12.01.0344",
+    "ClientLatestVersion":  "2.3.6",
     "ClientDownloadUrl":  "https://github.com/alphankilicaslan/AlpTogether/releases/latest/download/AlpTogether.exe",
-    "GlobalAnnouncement":  "AlpTogether ve AlpNet Pulse v2.3.3 Kararlı Sürümü Yayında! Kişi bazlı donanım telemetrisi ve hızlı sürücü denetleyicisi aktif.",
+    "GlobalAnnouncement":  "Yeni Sürüm: JarvisAnti v1.1.0 Yayında! Yanlış tetiklenme düzeltmeleri, Yönetici (UAC) desteği, sabit Jarvis sohbet modu ve arka plan /compact artık AlpTogether\u0027da.",
     "Apps":  [
                  {
                      "Id":  "alpnet-pulse",
@@ -14,10 +14,8 @@
                      "HighlightText":  "HİBRİT KURULUM DESTEKLİ (AlpNet.Setup.exe + Doğrudan Paket Senkronizasyonu)",
                      "AccentColorHex":  "#1E88E5",
                      "IconPackUri":  "pack://application:,,,/Assets/AppIcons/alpnet_official.png",
-                     "LatestVersion":  "2.3.3",
+                     "LatestVersion":  "2.4.3",
                      "ReleaseDate":  "2 Kasım 2026",
-                     "DownloadSizeText":  "81.4 MB",
-                     "SizeBytes":  81400000,
                      "PackageType":  0,
                      "PreferredHybridMode":  0,
                      "DirectDownloadUrl":  "https://github.com/alphankilicaslan/AlpNet/releases/download/Update/AlpNet.Pulse.exe",
@@ -57,10 +55,10 @@
                                             "AppIconUri":  "",
                                             "Version":  "2.2.9",
                                             "ReleaseDate":  "2 Kasım 2026",
-                                            "Title":  "Türk Telekom ISS DNS Zehirlenmesi (195.175.254.2) & Discord Açılmama Sorunu Çözüldü",
+                                            "Title":  "Türk Telekom ISS DNS Zehirlenmesi (195.175.254.2) \u0026 Discord Açılmama Sorunu Çözüldü",
                                             "Tag":  "KRİTİK ONARIM",
                                             "Changes":  [
-                                                            "Emin ve Türk Telekom kullanıcılarında Discord ve Roblox'un 195.175.254.2 adresine yönlendirilerek açılmaması sorunu tamamen çözüldü.",
+                                                            "Emin ve Türk Telekom kullanıcılarında Discord ve Roblox\u0027un 195.175.254.2 adresine yönlendirilerek açılmaması sorunu tamamen çözüldü.",
                                                             "WireSock VPN tüneline şifreli Cloudflare DNS (1.1.1.1, 1.0.0.1) entegre edildi; DNS sorguları ISS sansürüne takılmadan tünel içinden şifreli akar.",
                                                             "Windows 11 DoH (DNS-over-HTTPS) otomatik yükseltmesi ve anında önbellek temizleme (ipconfig /flushdns) entegre edildi.",
                                                             "Tünel profili güncellendiğinde arka planda çalışan servis kesintisiz ve 150ms içinde yeni ayarlarla otomatik tazelenir."
@@ -130,7 +128,10 @@
                      "SelectedHybridModeDescription":  "Birleşik Hibrit Mod: Setup ve uygulama dosyalarını AlpTogether içinde otomatik kurar ve doğrular.",
                      "PrimaryButtonText":  "HEMEN YÜKLE",
                      "StateBadgeText":  "BULUTTA MEVCUT",
-                     "VersionDisplay":  "Son Sürüm: v2.2.7  •  81.4 MB"
+                     "ExpectedSha256":  "57FF88B03C775BCED57C4F09021110EADF7D2E20068F5B404E81559B76430239",
+                     "SizeBytes":  25179845,
+                     "DownloadSizeText":  "24,0 MB",
+                     "VersionDisplay":  "Son Surum: v2.4.3  •  24,0 MB"
                  },
                  {
                      "Id":  "alpfinans",
@@ -142,10 +143,8 @@
                      "HighlightText":  "DOĞRUDAN PAKET + SQLITE VERİTABANI BÜTÜNLÜK KORUMASI",
                      "AccentColorHex":  "#00C853",
                      "IconPackUri":  "pack://application:,,,/Assets/AppIcons/alpfinans_official.png",
-                     "LatestVersion":  "1.1.0",
+                     "LatestVersion":  "1.1.1",
                      "ReleaseDate":  "19 Ekim 2026",
-                     "DownloadSizeText":  "34.2 MB",
-                     "SizeBytes":  34200000,
                      "PackageType":  1,
                      "PreferredHybridMode":  2,
                      "DirectDownloadUrl":  "https://github.com/alphankilicaslan/AlpFinans/releases/latest/download/AlpFinans.exe",
@@ -219,7 +218,10 @@
                      "SelectedHybridModeDescription":  "Birleşik Hibrit Mod: Setup ve uygulama dosyalarını AlpTogether içinde otomatik kurar ve doğrular.",
                      "PrimaryButtonText":  "HEMEN YÜKLE",
                      "StateBadgeText":  "BULUTTA MEVCUT",
-                     "VersionDisplay":  "Son Sürüm: v1.1.0  •  34.2 MB"
+                     "ExpectedSha256":  "46C5273723AC2115288DB6F6F6987F0B9C41BE1B65FFFF6208FC223B6D6F805F",
+                     "SizeBytes":  32649015,
+                     "DownloadSizeText":  "31,1 MB",
+                     "VersionDisplay":  "Son Surum: v1.1.1  •  31,1 MB"
                  },
                  {
                      "Id":  "alphagravity",
@@ -231,10 +233,8 @@
                      "HighlightText":  "KURUMSAL LLM + 3D BİLGİ AĞI GÖRSELLEŞTİRME",
                      "AccentColorHex":  "#FF6D00",
                      "IconPackUri":  "pack://application:,,,/Assets/AppIcons/alphagravity_official.png",
-                     "LatestVersion":  "1.1.0",
+                     "LatestVersion":  "1.1.1",
                      "ReleaseDate":  "19 Ekim 2026",
-                     "DownloadSizeText":  "208 MB",
-                     "SizeBytes":  208500000,
                      "PackageType":  1,
                      "PreferredHybridMode":  2,
                      "DirectDownloadUrl":  "https://github.com/alphankilicaslan/AlphaGravity/releases/latest/download/AlphaGravity.exe",
@@ -311,7 +311,10 @@
                      "SelectedHybridModeDescription":  "Birleşik Hibrit Mod: Setup ve uygulama dosyalarını AlpTogether içinde otomatik kurar ve doğrular.",
                      "PrimaryButtonText":  "HEMEN YÜKLE",
                      "StateBadgeText":  "BULUTTA MEVCUT",
-                     "VersionDisplay":  "Son Sürüm: v1.1.0  •  208 MB"
+                     "ExpectedSha256":  "747CD3A3C1DE019DCDDFF1E5E73108400C108ADB2D5EFF3DCA527FECB8EAB93F",
+                     "SizeBytes":  188552891,
+                     "DownloadSizeText":  "179,8 MB",
+                     "VersionDisplay":  "Son Surum: v1.1.1  •  179,8 MB"
                  },
                  {
                      "Id":  "alprust-plus",
@@ -323,10 +326,8 @@
                      "HighlightText":  "GERÇEK ZAMANLI SUNUCU TAKİBİ VE AKILLI ANAHTAR YÖNETİMİ",
                      "AccentColorHex":  "#D84315",
                      "IconPackUri":  "pack://application:,,,/Assets/AppIcons/alprust_official.png",
-                     "LatestVersion":  "1.2.0",
+                     "LatestVersion":  "1.2.1",
                      "ReleaseDate":  "14 Kasım 2026",
-                     "DownloadSizeText":  "9.4 MB",
-                     "SizeBytes":  9350144,
                      "PackageType":  1,
                      "PreferredHybridMode":  2,
                      "DirectDownloadUrl":  "https://github.com/alphankilicaslan/AlpRustPlus/releases/latest/download/AlpRust+.exe",
@@ -359,7 +360,7 @@
                                             "AppIconUri":  "",
                                             "Version":  "1.2.0",
                                             "ReleaseDate":  "14 Kasım 2026",
-                                            "Title":  "Yeni Rust + Tauri Motoru, RustLite Oyuncu Analizi & NumPad Şalter Kontrolü",
+                                            "Title":  "Yeni Rust + Tauri Motoru, RustLite Oyuncu Analizi \u0026 NumPad Şalter Kontrolü",
                                             "Tag":  "BÜYÜK GÜNCELLEME",
                                             "Changes":  [
                                                             "Tamamen yenilenen Rust + Tauri v2 masaüstü istemcisi (AlpRust+.exe) ile ultra düşük RAM ve gecikme.",
@@ -383,7 +384,10 @@
                      "SelectedHybridModeDescription":  "Birleşik Hibrit Mod: Setup ve uygulama dosyalarını AlpTogether içinde otomatik kurar ve doğrular.",
                      "PrimaryButtonText":  "HEMEN YÜKLE",
                      "StateBadgeText":  "BULUTTA MEVCUT",
-                     "VersionDisplay":  "Son Sürüm: v1.2.0  •  9.4 MB"
+                     "ExpectedSha256":  "9CD131E60F636B5D6FA0F9ACAFA8F602C32BA2CC51690564F4FC1490D0A5C65E",
+                     "SizeBytes":  106802512,
+                     "DownloadSizeText":  "101,9 MB",
+                     "VersionDisplay":  "Son Surum: v1.2.1  •  101,9 MB"
                  },
                  {
                      "Id":  "alplingo",
@@ -469,6 +473,93 @@
                      "PrimaryButtonText":  "HEMEN YÜKLE",
                      "StateBadgeText":  "BULUTTA MEVCUT",
                      "VersionDisplay":  "Son Sürüm: v1.1.0  •  1.45 GB"
+                 },
+                 {
+                     "Id":  "jarvisanti",
+                     "Name":  "JarvisAnti",
+                     "Subtitle":  "7/24 Siri Tarzı Ses Tonu Algılayıcı \u0026 Antigravity Sesli Asistan Köprüsü",
+                     "Category":  "Yapay Zeka \u0026 Asistan",
+                     "Developer":  "Alphan Kılıçaslan",
+                     "Description":  "Google Antigravity için tamamen çevrimdışı (ONNX) çalışan 7/24 ses tonu ve uyandırma kelimesi algılayıcısı. Silero VAD v5, Sherpa-ONNX KWS, openWakeWord, konuşmacı biyometrik doğrulama, çift el alkışı ile uyandırma, Siri küresi animasyonu ve dahili log görüntüleyici sunar.",
+                     "HighlightText":  "ÇEVRİMDIŞI ONNX NÖRAL UYANDIRMA + SES TONU BİYOMETRİSİ + ÇİFT EL ALKIŞI",
+                     "AccentColorHex":  "#2563EB",
+                     "IconPackUri":  "pack://application:,,,/Assets/AppIcons/jarvisanti_official.png",
+                     "LatestVersion":  "1.1.2",
+                     "ReleaseDate":  "24 Kasım 2026",
+                     "PackageType":  1,
+                     "PreferredHybridMode":  2,
+                     "DirectDownloadUrl":  "https://github.com/alphankilicaslan/JarvisAnti/releases/latest/download/JarvisAnti.exe",
+                     "InstallerDownloadUrl":  "",
+                     "InstallerSilentArgs":  "/auto",
+                     "FirebaseStateUrl":  "",
+                     "GitHubRepoUrl":  "https://github.com/alphankilicaslan/JarvisAnti",
+                     "ExecutableName":  "JarvisAnti.exe",
+                     "InstallerFileName":  "",
+                     "DefaultInstallSubFolder":  "JarvisAnti",
+                     "CandidateExistingPaths":  [
+                                                    "C:\\Users\\Alphan.MonsterAlphan\\Desktop\\JarvisAnti\\J",
+                                                    "C:\\Users\\Alphan.MonsterAlphan\\AppData\\Local\\JarvisAnti"
+                                                ],
+                     "ProcessNamesToKill":  [
+                                                "JarvisAnti"
+                                            ],
+                     "CompanionFiles":  [
+
+                                        ],
+                     "RequiresDotNet9":  false,
+                     "HasCustomInstaller":  false,
+                     "HybridBadgeText":  "DOĞRUDAN PAKET",
+                     "PatchNotes":  [
+                                        {
+                                            "AppName":  "JarvisAnti",
+                                            "AppId":  "jarvisanti",
+                                            "AppIconUri":  "",
+                                            "Version":  "1.1.0",
+                                            "ReleaseDate":  "24 Kasım 2026",
+                                            "Title":  "JarvisAnti v1.1.0 — Doğruluk, UAC Yetki \u0026 Sabit Sohbet/Compact Güncellemesi",
+                                            "Tag":  "ÖNEMLİ GÜNCELLEME",
+                                            "Changes":  [
+                                                            "Sessizlikte ve rastgele konuşmalarda yanlış tetiklenme sorunu Silero VAD + ham enerji kapısı + kelime akustik doğrulaması ile giderildi.",
+                                                            "Yönetici (UAC) yetkisiyle çalışan Antigravity pencereleri için UIPI uyumluluğu eklendi.",
+                                                            "Ayarlara \u0027Son kaldığın projede konuş\u0027 / \u0027Sabit Jarvis sohbet yeri\u0027 seçimi ve sesli mod bitiminde sıfır bekleten arka plan /compact eklendi.",
+                                                            "Yeni yuvarlatılmış squircle mavi JARVIS ikonu uygulandı."
+                                                        ],
+                                            "ImageUrl":  null
+                                        },
+                                        {
+                                            "AppName":  "JarvisAnti",
+                                            "AppId":  "jarvisanti",
+                                            "AppIconUri":  "",
+                                            "Version":  "1.0.0",
+                                            "ReleaseDate":  "24 Kasım 2026",
+                                            "Title":  "JarvisAnti v1.0.0 — İlk Kararlı Sürüm \u0026 AlpTogether Ekosistem Entegrasyonu",
+                                            "Tag":  "YENİ UYGULAMA",
+                                            "Changes":  [
+                                                            "Tamamen çevrimdışı ONNX nöral uyandırma motoru (Silero VAD v5 + Sherpa-ONNX KWS + openWakeWord + konuşmacı biyometrik doğrulama).",
+                                                            "Çift el alkışı (Double Clap) ile uyandırma, Siri küresi animasyonu, canlı ses tonu test ölçeri ve dahili log görüntüleyici eklendi.",
+                                                            "AlpTogether bulut whitelist, HWID doğrulama, otomatik güncelleme kontrolü ve dinamik taşınabilir tek dosya (.exe) mimarisi entegre edildi."
+                                                        ],
+                                            "ImageUrl":  null
+                                        }
+                                    ],
+                     "IsInstalled":  false,
+                     "InstalledVersion":  "-",
+                     "InstallPath":  "",
+                     "UpdateAvailable":  false,
+                     "IsRunning":  false,
+                     "IsBusy":  false,
+                     "ProgressPercent":  0,
+                     "StatusText":  "Hazır",
+                     "SpeedText":  "",
+                     "HealthStatus":  "Doğrulanmadı",
+                     "SelectedHybridMode":  0,
+                     "SelectedHybridModeDescription":  "Doğrudan Paket Modu: JarvisAnti.exe dosyasını doğrudan indirir ve doğrular.",
+                     "PrimaryButtonText":  "HEMEN YÜKLE",
+                     "StateBadgeText":  "BULUTTA MEVCUT",
+                     "ExpectedSha256":  "A5472790295B9C5746C051175381771B796029877FBC6B5B223C124CCCE4CB4F",
+                     "SizeBytes":  93097032,
+                     "DownloadSizeText":  "88,8 MB",
+                     "VersionDisplay":  "Son Surum: v1.1.2  •  88,8 MB"
                  }
              ]
 }
