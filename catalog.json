@@ -1,5 +1,5 @@
 {
-    "CatalogVersion":  "2026.12.01.0344",
+    "CatalogVersion":  "2026.12.01.0634",
     "ClientLatestVersion":  "2.3.6",
     "ClientDownloadUrl":  "https://github.com/alphankilicaslan/AlpTogether/releases/latest/download/AlpTogether.exe",
     "GlobalAnnouncement":  "Yeni Sürüm: JarvisAnti v1.1.0 Yayında! Yanlış tetiklenme düzeltmeleri, Yönetici (UAC) desteği, sabit Jarvis sohbet modu ve arka plan /compact artık AlpTogether\u0027da.",
@@ -14,7 +14,7 @@
                      "HighlightText":  "HİBRİT KURULUM DESTEKLİ (AlpNet.Setup.exe + Doğrudan Paket Senkronizasyonu)",
                      "AccentColorHex":  "#1E88E5",
                      "IconPackUri":  "pack://application:,,,/Assets/AppIcons/alpnet_official.png",
-                     "LatestVersion":  "2.4.3",
+                     "LatestVersion":  "2.4.4",
                      "ReleaseDate":  "2 Kasım 2026",
                      "PackageType":  0,
                      "PreferredHybridMode":  0,
@@ -128,10 +128,10 @@
                      "SelectedHybridModeDescription":  "Birleşik Hibrit Mod: Setup ve uygulama dosyalarını AlpTogether içinde otomatik kurar ve doğrular.",
                      "PrimaryButtonText":  "HEMEN YÜKLE",
                      "StateBadgeText":  "BULUTTA MEVCUT",
-                     "ExpectedSha256":  "57FF88B03C775BCED57C4F09021110EADF7D2E20068F5B404E81559B76430239",
-                     "SizeBytes":  25179845,
+                     "ExpectedSha256":  "A82EEBF64CBB2B90B5A498F362CAFC57F61822DF622D017E11D8C46D038C35D0",
+                     "SizeBytes":  25183941,
                      "DownloadSizeText":  "24,0 MB",
-                     "VersionDisplay":  "Son Surum: v2.4.3  •  24,0 MB"
+                     "VersionDisplay":  "Son Surum: v2.4.4  •  24,0 MB"
                  },
                  {
                      "Id":  "alpfinans",
