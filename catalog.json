@@ -1,5 +1,5 @@
 {
-    "CatalogVersion":  "2026.12.01.0724",
+    "CatalogVersion":  "2026.12.01.0726",
     "ClientLatestVersion":  "2.3.6",
     "ClientDownloadUrl":  "https://github.com/alphankilicaslan/AlpTogether/releases/latest/download/AlpTogether.exe",
     "GlobalAnnouncement":  "Yeni Sürüm: JarvisAnti v1.1.0 Yayında! Yanlış tetiklenme düzeltmeleri, Yönetici (UAC) desteği, sabit Jarvis sohbet modu ve arka plan /compact artık AlpTogether\u0027da.",
@@ -484,7 +484,7 @@
                      "HighlightText":  "ÇEVRİMDIŞI ONNX NÖRAL UYANDIRMA + SES TONU BİYOMETRİSİ + ÇİFT EL ALKIŞI",
                      "AccentColorHex":  "#2563EB",
                      "IconPackUri":  "pack://application:,,,/Assets/AppIcons/jarvisanti_official.png",
-                     "LatestVersion":  "1.1.2",
+                     "LatestVersion":  "1.1.4",
                      "ReleaseDate":  "24 Kasım 2026",
                      "PackageType":  1,
                      "PreferredHybridMode":  2,
@@ -556,10 +556,10 @@
                      "SelectedHybridModeDescription":  "Doğrudan Paket Modu: JarvisAnti.exe dosyasını doğrudan indirir ve doğrular.",
                      "PrimaryButtonText":  "HEMEN YÜKLE",
                      "StateBadgeText":  "BULUTTA MEVCUT",
-                     "ExpectedSha256":  "4E9B3761883EEC3E79D6F6070C9419AE61560C474179C23F653BE313466FA5A7",
-                     "SizeBytes":  96516223,
+                     "ExpectedSha256":  "CFB2A47E8901C3482C1B71808FFE5DA053D4B15C77353E299F6E1DEC3384B196",
+                     "SizeBytes":  96517263,
                      "DownloadSizeText":  "92,0 MB",
-                     "VersionDisplay":  "Son Surum: v1.1.2  •  92,0 MB"
+                     "VersionDisplay":  "Son Surum: v1.1.4  •  92,0 MB"
                  }
              ]
 }
