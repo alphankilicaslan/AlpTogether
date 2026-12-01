@@ -1,5 +1,5 @@
 {
-    "CatalogVersion":  "2026.12.01.0643",
+    "CatalogVersion":  "2026.12.01.0724",
     "ClientLatestVersion":  "2.3.6",
     "ClientDownloadUrl":  "https://github.com/alphankilicaslan/AlpTogether/releases/latest/download/AlpTogether.exe",
     "GlobalAnnouncement":  "Yeni Sürüm: JarvisAnti v1.1.0 Yayında! Yanlış tetiklenme düzeltmeleri, Yönetici (UAC) desteği, sabit Jarvis sohbet modu ve arka plan /compact artık AlpTogether\u0027da.",
@@ -556,10 +556,10 @@
                      "SelectedHybridModeDescription":  "Doğrudan Paket Modu: JarvisAnti.exe dosyasını doğrudan indirir ve doğrular.",
                      "PrimaryButtonText":  "HEMEN YÜKLE",
                      "StateBadgeText":  "BULUTTA MEVCUT",
-                     "ExpectedSha256":  "A5472790295B9C5746C051175381771B796029877FBC6B5B223C124CCCE4CB4F",
-                     "SizeBytes":  93097032,
-                     "DownloadSizeText":  "88,8 MB",
-                     "VersionDisplay":  "Son Surum: v1.1.2  •  88,8 MB"
+                     "ExpectedSha256":  "4E9B3761883EEC3E79D6F6070C9419AE61560C474179C23F653BE313466FA5A7",
+                     "SizeBytes":  96516223,
+                     "DownloadSizeText":  "92,0 MB",
+                     "VersionDisplay":  "Son Surum: v1.1.2  •  92,0 MB"
                  }
              ]
 }
