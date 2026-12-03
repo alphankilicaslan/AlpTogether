@@ -1,8 +1,8 @@
 {
-    "CatalogVersion":  "2026.12.01.0726",
-    "ClientLatestVersion":  "2.3.6",
+    "CatalogVersion":  "2026.12.03.0709",
+    "ClientLatestVersion":  "2.3.7",
     "ClientDownloadUrl":  "https://github.com/alphankilicaslan/AlpTogether/releases/latest/download/AlpTogether.exe",
-    "GlobalAnnouncement":  "Yeni Sürüm: JarvisAnti v1.1.0 Yayında! Yanlış tetiklenme düzeltmeleri, Yönetici (UAC) desteği, sabit Jarvis sohbet modu ve arka plan /compact artık AlpTogether\u0027da.",
+    "GlobalAnnouncement":  "AlpTogether v2.3.7 Yayında! AlpGesture v1.5.0 ve CGNAT\u0027sız çok oyunculu AlpHands VR v1.0.0 artık ekosistemde; merkezi yetkilendirme ve uzaktan otomatik kaldırma aktif.",
     "Apps":  [
                  {
                      "Id":  "alpnet-pulse",
@@ -560,6 +560,151 @@
                      "SizeBytes":  96517263,
                      "DownloadSizeText":  "92,0 MB",
                      "VersionDisplay":  "Son Surum: v1.1.4  •  92,0 MB"
+                 },
+                 {
+                     "Id":  "alpgesture",
+                     "Name":  "AlpGesture",
+                     "Subtitle":  "Iron Man El Hareketi Otomasyonu, Hava Faresi \u0026 3D/2D Hologram Stüdyosu",
+                     "Category":  "Yapay Zeka \u0026 Otomasyon",
+                     "Developer":  "Alphan Kılıçaslan",
+                     "Description":  "Web kameranız üzerinden MediaPipe RunningMode.VIDEO ile 60 FPS el hareketi algılama, uygulama bazlı otomasyon kuralları, hassas hava faresi (Air Mouse) ve çift elle döndürülebilen 3D/2D hologram stüdyosu.",
+                     "HighlightText":  "60 FPS EL TAKİBİ + HAVA FARESİ + 3D/2D HOLOGRAM KONTROLÜ",
+                     "AccentColorHex":  "#00D2FF",
+                     "IconPackUri":  "pack://application:,,,/Assets/AppIcons/alpgesture_official.png",
+                     "LatestVersion":  "1.5.0",
+                     "ReleaseDate":  "3 Aralık 2026",
+                     "PackageType":  1,
+                     "PreferredHybridMode":  2,
+                     "DirectDownloadUrl":  "https://github.com/alphankilicaslan/AlpGesture/releases/latest/download/AlpGesture.exe",
+                     "InstallerDownloadUrl":  "",
+                     "InstallerSilentArgs":  "/auto",
+                     "FirebaseStateUrl":  "",
+                     "GitHubRepoUrl":  "https://github.com/alphankilicaslan/AlpGesture",
+                     "ExecutableName":  "AlpGesture.exe",
+                     "InstallerFileName":  "",
+                     "DefaultInstallSubFolder":  "AlpGesture",
+                     "CandidateExistingPaths":  [
+                                                    "C:\\Users\\Alphan.MonsterAlphan\\Desktop\\AlpGesture",
+                                                    "C:\\Users\\Alphan.MonsterAlphan\\AppData\\Local\\AlpGesture"
+                                                ],
+                     "ProcessNamesToKill":  [
+                                                "AlpGesture"
+                                            ],
+                     "CompanionFiles":  [
+
+                                        ],
+                     "RequiresDotNet9":  false,
+                     "HasCustomInstaller":  false,
+                     "HybridBadgeText":  "DOĞRUDAN PAKET",
+                     "PatchNotes":  [
+                                        {
+                                            "AppName":  "AlpGesture",
+                                            "AppId":  "alpgesture",
+                                            "AppIconUri":  "",
+                                            "Version":  "1.5.0",
+                                            "ReleaseDate":  "3 Aralık 2026",
+                                            "Title":  "AlpGesture v1.5.0 — Tek Dosya EXE, AlpTogether Yetkilendirme \u0026 Otomatik Güncelleme",
+                                            "Tag":  "YENİ UYGULAMA",
+                                            "Changes":  [
+                                                            "MediaPipe RunningMode.VIDEO ile düşük ışıkta kesintisiz el takibi ve el kimliği kilitleme.",
+                                                            "AlpTogether bulut HWID whitelist doğrulaması, otomatik arka plan güncelleme ve güvenli uzaktan kaldırma entegrasyonu.",
+                                                            "Özel squircle logo ve taşınabilir tek dosya AlpGesture.exe paketi."
+                                                        ],
+                                            "ImageUrl":  null
+                                        }
+                                    ],
+                     "IsInstalled":  false,
+                     "InstalledVersion":  "-",
+                     "InstallPath":  "",
+                     "UpdateAvailable":  false,
+                     "IsRunning":  false,
+                     "IsBusy":  false,
+                     "ProgressPercent":  0,
+                     "StatusText":  "Hazır",
+                     "SpeedText":  "",
+                     "HealthStatus":  "Doğrulanmadı",
+                     "SelectedHybridMode":  0,
+                     "SelectedHybridModeDescription":  "Doğrudan Paket Modu: AlpGesture.exe dosyasını doğrudan indirir ve doğrular.",
+                     "PrimaryButtonText":  "HEMEN YÜKLE",
+                     "StateBadgeText":  "BULUTTA MEVCUT",
+                     "ExpectedSha256":  "2D832F96E61F681469FA2FB3CEF3C5992BDDE6E49C42F2FC6874810B3BF2A587",
+                     "SizeBytes":  192165332,
+                     "DownloadSizeText":  "183,3 MB",
+                     "VersionDisplay":  "Son Surum: v1.5.0  •  183,3 MB"
+                 },
+                 {
+                     "Id":  "alphands-vr",
+                     "Name":  "AlpHands VR",
+                     "Subtitle":  "Gerçek Zamanlı 3D Çok Oyunculu El Takibi \u0026 CGNAT\u0027sız Bulut VR Oyunu",
+                     "Category":  "Oyun \u0026 VR",
+                     "Developer":  "Alphan Kılıçaslan",
+                     "Description":  "Web kamerasıyla çalışan 21 eklemli 3D el iskeleti, 2 kemikli analitik kol IK mekaniği, kafa eğme yürüyüş kontrolü ve Cloudflare Durable Objects üzerinde 7/24 ücretsiz çalışan çok oyunculu 3D VR sosyal oyun.",
+                     "HighlightText":  "CGNAT\u0027SIZ BULUT SUNUCU + 3D EL FİZİĞİ + KAFA KONTROLÜ",
+                     "AccentColorHex":  "#10B981",
+                     "IconPackUri":  "pack://application:,,,/Assets/AppIcons/alphandsvr_official.png",
+                     "LatestVersion":  "1.0.0",
+                     "ReleaseDate":  "3 Aralık 2026",
+                     "PackageType":  1,
+                     "PreferredHybridMode":  2,
+                     "DirectDownloadUrl":  "https://github.com/alphankilicaslan/AlpHandsVR/releases/latest/download/AlpHandsVR.exe",
+                     "InstallerDownloadUrl":  "",
+                     "InstallerSilentArgs":  "/auto",
+                     "FirebaseStateUrl":  "",
+                     "GitHubRepoUrl":  "https://github.com/alphankilicaslan/AlpHandsVR",
+                     "ExecutableName":  "AlpHandsVR.exe",
+                     "InstallerFileName":  "",
+                     "DefaultInstallSubFolder":  "AlpHandsVR",
+                     "CandidateExistingPaths":  [
+                                                    "C:\\Users\\Alphan.MonsterAlphan\\Desktop\\AlpGesture\\game\\desktop",
+                                                    "C:\\Users\\Alphan.MonsterAlphan\\AppData\\Local\\AlpHandsVR"
+                                                ],
+                     "ProcessNamesToKill":  [
+                                                "AlpHandsVR"
+                                            ],
+                     "CompanionFiles":  [
+
+                                        ],
+                     "RequiresDotNet9":  true,
+                     "HasCustomInstaller":  false,
+                     "HybridBadgeText":  "DOĞRUDAN PAKET",
+                     "PatchNotes":  [
+                                        {
+                                            "AppName":  "AlpHands VR",
+                                            "AppId":  "alphands-vr",
+                                            "AppIconUri":  "",
+                                            "Version":  "1.0.0",
+                                            "ReleaseDate":  "3 Aralık 2026",
+                                            "Title":  "AlpHands VR v1.0.0 — 3D El Mekaniği İyileştirmesi \u0026 CGNAT\u0027sız Bulut Sunucu",
+                                            "Tag":  "YENİ OYUN",
+                                            "Changes":  [
+                                                            "Cloudflare Workers + Durable Objects ile port açmadan 7/24 ücretsiz çok oyunculu sunucu (https://alphands-vr.alphankilicaslan.workers.dev).",
+                                                            "Pinhole derinlik kalibrasyonu, 3D metrik pinch doğrulaması, anatomik kemik uzunluğu kilidi ve doğru daralan 2 kemikli IK kol mekaniği.",
+                                                            "AlpTogether bulut HWID whitelist doğrulaması, otomatik güncelleme ve güvenli uzaktan kaldırma entegrasyonu."
+                                                        ],
+                                            "ImageUrl":  null
+                                        }
+                                    ],
+                     "IsInstalled":  false,
+                     "InstalledVersion":  "-",
+                     "InstallPath":  "",
+                     "UpdateAvailable":  false,
+                     "IsRunning":  false,
+                     "IsBusy":  false,
+                     "ProgressPercent":  0,
+                     "StatusText":  "Hazır",
+                     "SpeedText":  "",
+                     "HealthStatus":  "Doğrulanmadı",
+                     "SelectedHybridMode":  0,
+                     "SelectedHybridModeDescription":  "Doğrudan Paket Modu: AlpHandsVR.exe dosyasını doğrudan indirir ve doğrular.",
+                     "PrimaryButtonText":  "HEMEN YÜKLE",
+                     "StateBadgeText":  "BULUTTA MEVCUT",
+                     "ExpectedSha256":  "23975BF0E140F6374DD3CE674D1451526738B2FCBFA32C646EBC822B1C2B9ECB",
+                     "SizeBytes":  2858301,
+                     "DownloadSizeText":  "2,7 MB",
+                     "VersionDisplay":  "Son Surum: v1.0.0  •  2,7 MB"
                  }
-             ]
+             ],
+    "RetiredApps":  [
+
+                    ]
 }
