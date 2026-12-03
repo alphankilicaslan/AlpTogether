@@ -1,5 +1,5 @@
 {
-    "CatalogVersion":  "2026.12.04.0105",
+    "CatalogVersion":  "2026.12.04.0106",
     "ClientLatestVersion":  "2.3.7",
     "ClientDownloadUrl":  "https://github.com/alphankilicaslan/AlpTogether/releases/latest/download/AlpTogether.exe",
     "GlobalAnnouncement":  "AlpTogether v2.3.7 Yayında! AlpGesture v1.5.0 ve CGNAT\u0027sız çok oyunculu AlpHands VR v1.0.0 artık ekosistemde; merkezi yetkilendirme ve uzaktan otomatik kaldırma aktif.",
@@ -642,7 +642,7 @@
                      "HighlightText":  "CGNAT\u0027SIZ BULUT SUNUCU + 3D EL FİZİĞİ + KAFA KONTROLÜ",
                      "AccentColorHex":  "#10B981",
                      "IconPackUri":  "pack://application:,,,/Assets/AppIcons/alphandsvr_official.png",
-                     "LatestVersion":  "1.0.0",
+                     "LatestVersion":  "1.0.1",
                      "ReleaseDate":  "3 Aralık 2026",
                      "PackageType":  1,
                      "PreferredHybridMode":  2,
@@ -701,7 +701,7 @@
                      "ExpectedSha256":  "1F9E4FA03ECF331128486EA78B9D487AE7BE82706FCFDF10FBE5A755AF5B7F81",
                      "SizeBytes":  2858301,
                      "DownloadSizeText":  "2,7 MB",
-                     "VersionDisplay":  "Son Surum: v1.0.0  •  2,7 MB"
+                     "VersionDisplay":  "Son Surum: v1.0.1  •  2,7 MB"
                  }
              ],
     "RetiredApps":  [
