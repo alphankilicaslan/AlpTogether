@@ -1,5 +1,5 @@
 {
-    "CatalogVersion":  "2026.12.04.0106",
+    "CatalogVersion":  "2026.12.08.0959",
     "ClientLatestVersion":  "2.3.7",
     "ClientDownloadUrl":  "https://github.com/alphankilicaslan/AlpTogether/releases/latest/download/AlpTogether.exe",
     "GlobalAnnouncement":  "AlpTogether v2.3.7 Yayında! AlpGesture v1.5.0 ve CGNAT\u0027sız çok oyunculu AlpHands VR v1.0.0 artık ekosistemde; merkezi yetkilendirme ve uzaktan otomatik kaldırma aktif.",
@@ -702,6 +702,62 @@
                      "SizeBytes":  2858301,
                      "DownloadSizeText":  "2,7 MB",
                      "VersionDisplay":  "Son Surum: v1.0.1  •  2,7 MB"
+                 },
+                 {
+                     "Id":  "alphajarvis",
+                     "Name":  "AlphaJarvis",
+                     "Subtitle":  "Gelişmiş Kişisel Antigravity, Sesle Uyandırma & Gemini Live Masaüstü Asistanı",
+                     "Category":  "Yapay Zeka & Otomasyon",
+                     "Developer":  "Alphan Kılıçaslan",
+                     "Description":  "7/24 düşük CPU ile sesle uyandırma (Silero VAD + Laya), Gemini Live gerçek zamanlı sesli/görüntülü sohbet, Beyin kalıcı hafıza ve güvenli araç yürütme (SafetyGuard) özelliklerini tek masaüstü uygulamasında birleştiren kişisel yapay zeka asistanı.",
+                     "HighlightText":  "GEMINI LIVE + SESLE UYANDIRMA + BEYİN HAFIZA",
+                     "AccentColorHex":  "#38BDF8",
+                     "IconPackUri":  "pack://application:,,,/Assets/AppIcons/jarvisanti_official.png",
+                     "LatestVersion":  "1.1.1",
+                     "ReleaseDate":  "8 Aralık 2026",
+                     "PackageType":  1,
+                     "PreferredHybridMode":  2,
+                     "DirectDownloadUrl":  "https://github.com/alphankilicaslan/AlphaJarvis/releases/latest/download/AlphaJarvis.exe",
+                     "InstallerDownloadUrl":  "",
+                     "InstallerSilentArgs":  "/auto",
+                     "FirebaseStateUrl":  "",
+                     "GitHubRepoUrl":  "https://github.com/alphankilicaslan/AlphaJarvis",
+                     "ExecutableName":  "AlphaJarvis.exe",
+                     "InstallerFileName":  "",
+                     "DefaultInstallSubFolder":  "AlphaJarvis",
+                     "CandidateExistingPaths":  [
+                                                    "C:\\Users\\Alphan.MonsterAlphan\\Desktop\\AlphaJarvis"
+                                                ],
+                     "ProcessNamesToKill":  [
+                                                "AlphaJarvis"
+                                            ],
+                     "CompanionFiles":  [
+
+                                        ],
+                     "RequiresDotNet9":  true,
+                     "HasCustomInstaller":  false,
+                     "HybridBadgeText":  "DOĞRUDAN PAKET",
+                     "PatchNotes":  [
+                                        {
+                                            "AppName":  "",
+                                            "AppId":  "",
+                                            "AppIconUri":  "",
+                                            "Version":  "1.1.1",
+                                            "ReleaseDate":  "8 Aralık 2026",
+                                            "Title":  "AlphaJarvis v1.1.1 — İlk AlpTogether & GitHub Yayını",
+                                            "Tag":  "YENİ UYGULAMA",
+                                            "Changes":  [
+                                                            "async void buton handler'larına try/catch koruması eklendi.",
+                                                            "GeminiLiveService.Dispose içinde _sendLock yarış durumu giderildi.",
+                                                            "AlpTogether ekosistemi ve GitHub Releases dağıtımı aktif edildi."
+                                                        ],
+                                            "ImageUrl":  null
+                                        }
+                                    ],
+                     "ExpectedSha256":  "441CB6985DFF76C76C76FCB13AEA06CFF559A3FD07D513F368306575285233A8",
+                     "SizeBytes":  26572617,
+                     "DownloadSizeText":  "25,3 MB",
+                     "VersionDisplay":  "Son Surum: v1.1.1  •  25,3 MB"
                  }
              ],
     "RetiredApps":  [
