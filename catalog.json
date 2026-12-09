@@ -1,8 +1,8 @@
 {
-    "CatalogVersion":  "2026.12.08.0959",
-    "ClientLatestVersion":  "2.3.7",
+    "CatalogVersion":  "2026.12.09.1511",
+    "ClientLatestVersion":  "2.3.8",
     "ClientDownloadUrl":  "https://github.com/alphankilicaslan/AlpTogether/releases/latest/download/AlpTogether.exe",
-    "GlobalAnnouncement":  "AlpTogether v2.3.7 Yayında! AlpGesture v1.5.0 ve CGNAT\u0027sız çok oyunculu AlpHands VR v1.0.0 artık ekosistemde; merkezi yetkilendirme ve uzaktan otomatik kaldırma aktif.",
+    "GlobalAnnouncement":  "AlpTogether v2.3.8 Yayında! Tüm ekosistem uygulamaları (AlpNet Pulse v2.4.6, AlpFinans v1.1.2, AlphaGravity v1.1.2, AlphaJarvis v1.1.2, AlpRust+ v1.2.2, JarvisAnti v1.1.5, AlpGesture v1.5.1, AlpHands VR v1.0.2) güvenlik, kararlılık ve performans güncellemeleriyle yenilendi.",
     "Apps":  [
                  {
                      "Id":  "alpnet-pulse",
@@ -14,7 +14,7 @@
                      "HighlightText":  "HİBRİT KURULUM DESTEKLİ (AlpNet.Setup.exe + Doğrudan Paket Senkronizasyonu)",
                      "AccentColorHex":  "#1E88E5",
                      "IconPackUri":  "pack://application:,,,/Assets/AppIcons/alpnet_official.png",
-                     "LatestVersion":  "2.4.5",
+                     "LatestVersion":  "2.4.6",
                      "ReleaseDate":  "2 Kasım 2026",
                      "PackageType":  0,
                      "PreferredHybridMode":  0,
@@ -128,10 +128,10 @@
                      "SelectedHybridModeDescription":  "Birleşik Hibrit Mod: Setup ve uygulama dosyalarını AlpTogether içinde otomatik kurar ve doğrular.",
                      "PrimaryButtonText":  "HEMEN YÜKLE",
                      "StateBadgeText":  "BULUTTA MEVCUT",
-                     "ExpectedSha256":  "AC286510EFA6F782508BD5D9263DE94FC9A234DBB0942439B606117C7AD0D4A3",
-                     "SizeBytes":  25179845,
-                     "DownloadSizeText":  "24,0 MB",
-                     "VersionDisplay":  "Son Surum: v2.4.5  •  24,0 MB"
+                     "ExpectedSha256":  "7BB72008A173646F3E209DD135F6D2E52DAAEE12B23A0C28890C479796DC71A2",
+                     "SizeBytes":  25228997,
+                     "DownloadSizeText":  "24,1 MB",
+                     "VersionDisplay":  "Son Surum: v2.4.6  •  24,1 MB"
                  },
                  {
                      "Id":  "alpfinans",
@@ -143,7 +143,7 @@
                      "HighlightText":  "DOĞRUDAN PAKET + SQLITE VERİTABANI BÜTÜNLÜK KORUMASI",
                      "AccentColorHex":  "#00C853",
                      "IconPackUri":  "pack://application:,,,/Assets/AppIcons/alpfinans_official.png",
-                     "LatestVersion":  "1.1.1",
+                     "LatestVersion":  "1.1.2",
                      "ReleaseDate":  "19 Ekim 2026",
                      "PackageType":  1,
                      "PreferredHybridMode":  2,
@@ -218,10 +218,10 @@
                      "SelectedHybridModeDescription":  "Birleşik Hibrit Mod: Setup ve uygulama dosyalarını AlpTogether içinde otomatik kurar ve doğrular.",
                      "PrimaryButtonText":  "HEMEN YÜKLE",
                      "StateBadgeText":  "BULUTTA MEVCUT",
-                     "ExpectedSha256":  "46C5273723AC2115288DB6F6F6987F0B9C41BE1B65FFFF6208FC223B6D6F805F",
-                     "SizeBytes":  32649015,
+                     "ExpectedSha256":  "2DE55571CE8274EEADAB510092979357FF939D55A4C299825A990E594CBE4A1A",
+                     "SizeBytes":  32661303,
                      "DownloadSizeText":  "31,1 MB",
-                     "VersionDisplay":  "Son Surum: v1.1.1  •  31,1 MB"
+                     "VersionDisplay":  "Son Surum: v1.1.2  •  31,1 MB"
                  },
                  {
                      "Id":  "alphagravity",
@@ -233,7 +233,7 @@
                      "HighlightText":  "KURUMSAL LLM + 3D BİLGİ AĞI GÖRSELLEŞTİRME",
                      "AccentColorHex":  "#FF6D00",
                      "IconPackUri":  "pack://application:,,,/Assets/AppIcons/alphagravity_official.png",
-                     "LatestVersion":  "1.1.1",
+                     "LatestVersion":  "1.1.2",
                      "ReleaseDate":  "19 Ekim 2026",
                      "PackageType":  1,
                      "PreferredHybridMode":  2,
@@ -311,10 +311,10 @@
                      "SelectedHybridModeDescription":  "Birleşik Hibrit Mod: Setup ve uygulama dosyalarını AlpTogether içinde otomatik kurar ve doğrular.",
                      "PrimaryButtonText":  "HEMEN YÜKLE",
                      "StateBadgeText":  "BULUTTA MEVCUT",
-                     "ExpectedSha256":  "747CD3A3C1DE019DCDDFF1E5E73108400C108ADB2D5EFF3DCA527FECB8EAB93F",
-                     "SizeBytes":  188552891,
+                     "ExpectedSha256":  "B272023F681846C4777409AA0C823014DEC48231A4BCBFC4F831C2AD48F5E638",
+                     "SizeBytes":  188585659,
                      "DownloadSizeText":  "179,8 MB",
-                     "VersionDisplay":  "Son Surum: v1.1.1  •  179,8 MB"
+                     "VersionDisplay":  "Son Surum: v1.1.2  •  179,8 MB"
                  },
                  {
                      "Id":  "alprust-plus",
@@ -326,7 +326,7 @@
                      "HighlightText":  "GERÇEK ZAMANLI SUNUCU TAKİBİ VE AKILLI ANAHTAR YÖNETİMİ",
                      "AccentColorHex":  "#D84315",
                      "IconPackUri":  "pack://application:,,,/Assets/AppIcons/alprust_official.png",
-                     "LatestVersion":  "1.2.1",
+                     "LatestVersion":  "1.2.2",
                      "ReleaseDate":  "14 Kasım 2026",
                      "PackageType":  1,
                      "PreferredHybridMode":  2,
@@ -384,10 +384,10 @@
                      "SelectedHybridModeDescription":  "Birleşik Hibrit Mod: Setup ve uygulama dosyalarını AlpTogether içinde otomatik kurar ve doğrular.",
                      "PrimaryButtonText":  "HEMEN YÜKLE",
                      "StateBadgeText":  "BULUTTA MEVCUT",
-                     "ExpectedSha256":  "9CD131E60F636B5D6FA0F9ACAFA8F602C32BA2CC51690564F4FC1490D0A5C65E",
-                     "SizeBytes":  106802512,
+                     "ExpectedSha256":  "D3CA6D9D13933FE7086B5F5690435D493EBC04BA6003CB61450E81AE649AFDE6",
+                     "SizeBytes":  106814800,
                      "DownloadSizeText":  "101,9 MB",
-                     "VersionDisplay":  "Son Surum: v1.2.1  •  101,9 MB"
+                     "VersionDisplay":  "Son Surum: v1.2.2  •  101,9 MB"
                  },
                  {
                      "Id":  "alplingo",
@@ -484,7 +484,7 @@
                      "HighlightText":  "ÇEVRİMDIŞI ONNX NÖRAL UYANDIRMA + SES TONU BİYOMETRİSİ + ÇİFT EL ALKIŞI",
                      "AccentColorHex":  "#2563EB",
                      "IconPackUri":  "pack://application:,,,/Assets/AppIcons/jarvisanti_official.png",
-                     "LatestVersion":  "1.1.4",
+                     "LatestVersion":  "1.1.5",
                      "ReleaseDate":  "24 Kasım 2026",
                      "PackageType":  1,
                      "PreferredHybridMode":  2,
@@ -556,10 +556,10 @@
                      "SelectedHybridModeDescription":  "Doğrudan Paket Modu: JarvisAnti.exe dosyasını doğrudan indirir ve doğrular.",
                      "PrimaryButtonText":  "HEMEN YÜKLE",
                      "StateBadgeText":  "BULUTTA MEVCUT",
-                     "ExpectedSha256":  "CFB2A47E8901C3482C1B71808FFE5DA053D4B15C77353E299F6E1DEC3384B196",
-                     "SizeBytes":  96517263,
+                     "ExpectedSha256":  "03F2C4EFBFE3653C7042CF90C86EDF3218890F6F39693E80ADCCD18E82796F3C",
+                     "SizeBytes":  96518404,
                      "DownloadSizeText":  "92,0 MB",
-                     "VersionDisplay":  "Son Surum: v1.1.4  •  92,0 MB"
+                     "VersionDisplay":  "Son Surum: v1.1.5  •  92,0 MB"
                  },
                  {
                      "Id":  "alpgesture",
@@ -571,7 +571,7 @@
                      "HighlightText":  "60 FPS EL TAKİBİ + HAVA FARESİ + 3D/2D HOLOGRAM KONTROLÜ",
                      "AccentColorHex":  "#00D2FF",
                      "IconPackUri":  "pack://application:,,,/Assets/AppIcons/alpgesture_official.png",
-                     "LatestVersion":  "1.5.0",
+                     "LatestVersion":  "1.5.1",
                      "ReleaseDate":  "3 Aralık 2026",
                      "PackageType":  1,
                      "PreferredHybridMode":  2,
@@ -627,10 +627,10 @@
                      "SelectedHybridModeDescription":  "Doğrudan Paket Modu: AlpGesture.exe dosyasını doğrudan indirir ve doğrular.",
                      "PrimaryButtonText":  "HEMEN YÜKLE",
                      "StateBadgeText":  "BULUTTA MEVCUT",
-                     "ExpectedSha256":  "815CF42AE7ED682EBE691E1587D4FA2E23AB1897E3ABE69CE5BD5E3FE42E30F1",
-                     "SizeBytes":  206785248,
+                     "ExpectedSha256":  "86ECF346715190E7CBBC8A4665B0F77D8DC3B3A7A6292DB68084B25C8A7378E4",
+                     "SizeBytes":  206787804,
                      "DownloadSizeText":  "197,2 MB",
-                     "VersionDisplay":  "Son Surum: v1.5.0  •  197,2 MB"
+                     "VersionDisplay":  "Son Surum: v1.5.1  •  197,2 MB"
                  },
                  {
                      "Id":  "alphands-vr",
@@ -642,7 +642,7 @@
                      "HighlightText":  "CGNAT\u0027SIZ BULUT SUNUCU + 3D EL FİZİĞİ + KAFA KONTROLÜ",
                      "AccentColorHex":  "#10B981",
                      "IconPackUri":  "pack://application:,,,/Assets/AppIcons/alphandsvr_official.png",
-                     "LatestVersion":  "1.0.1",
+                     "LatestVersion":  "1.0.2",
                      "ReleaseDate":  "3 Aralık 2026",
                      "PackageType":  1,
                      "PreferredHybridMode":  2,
@@ -698,22 +698,22 @@
                      "SelectedHybridModeDescription":  "Doğrudan Paket Modu: AlpHandsVR.exe dosyasını doğrudan indirir ve doğrular.",
                      "PrimaryButtonText":  "HEMEN YÜKLE",
                      "StateBadgeText":  "BULUTTA MEVCUT",
-                     "ExpectedSha256":  "1F9E4FA03ECF331128486EA78B9D487AE7BE82706FCFDF10FBE5A755AF5B7F81",
+                     "ExpectedSha256":  "38720B6535DA897E0292230DF5B212C5A5BEB3E637762D4D48036BE8DBE34EC6",
                      "SizeBytes":  2858301,
                      "DownloadSizeText":  "2,7 MB",
-                     "VersionDisplay":  "Son Surum: v1.0.1  •  2,7 MB"
+                     "VersionDisplay":  "Son Surum: v1.0.2  •  2,7 MB"
                  },
                  {
                      "Id":  "alphajarvis",
                      "Name":  "AlphaJarvis",
-                     "Subtitle":  "Gelişmiş Kişisel Antigravity, Sesle Uyandırma & Gemini Live Masaüstü Asistanı",
-                     "Category":  "Yapay Zeka & Otomasyon",
+                     "Subtitle":  "Gelişmiş Kişisel Antigravity, Sesle Uyandırma \u0026 Gemini Live Masaüstü Asistanı",
+                     "Category":  "Yapay Zeka \u0026 Otomasyon",
                      "Developer":  "Alphan Kılıçaslan",
                      "Description":  "7/24 düşük CPU ile sesle uyandırma (Silero VAD + Laya), Gemini Live gerçek zamanlı sesli/görüntülü sohbet, Beyin kalıcı hafıza ve güvenli araç yürütme (SafetyGuard) özelliklerini tek masaüstü uygulamasında birleştiren kişisel yapay zeka asistanı.",
                      "HighlightText":  "GEMINI LIVE + SESLE UYANDIRMA + BEYİN HAFIZA",
                      "AccentColorHex":  "#38BDF8",
                      "IconPackUri":  "pack://application:,,,/Assets/AppIcons/jarvisanti_official.png",
-                     "LatestVersion":  "1.1.1",
+                     "LatestVersion":  "1.1.2",
                      "ReleaseDate":  "8 Aralık 2026",
                      "PackageType":  1,
                      "PreferredHybridMode":  2,
@@ -744,20 +744,20 @@
                                             "AppIconUri":  "",
                                             "Version":  "1.1.1",
                                             "ReleaseDate":  "8 Aralık 2026",
-                                            "Title":  "AlphaJarvis v1.1.1 — İlk AlpTogether & GitHub Yayını",
+                                            "Title":  "AlphaJarvis v1.1.1 — İlk AlpTogether \u0026 GitHub Yayını",
                                             "Tag":  "YENİ UYGULAMA",
                                             "Changes":  [
-                                                            "async void buton handler'larına try/catch koruması eklendi.",
+                                                            "async void buton handler\u0027larına try/catch koruması eklendi.",
                                                             "GeminiLiveService.Dispose içinde _sendLock yarış durumu giderildi.",
                                                             "AlpTogether ekosistemi ve GitHub Releases dağıtımı aktif edildi."
                                                         ],
                                             "ImageUrl":  null
                                         }
                                     ],
-                     "ExpectedSha256":  "441CB6985DFF76C76C76FCB13AEA06CFF559A3FD07D513F368306575285233A8",
-                     "SizeBytes":  26572617,
-                     "DownloadSizeText":  "25,3 MB",
-                     "VersionDisplay":  "Son Surum: v1.1.1  •  25,3 MB"
+                     "ExpectedSha256":  "6408B60722F33EB553E8B4A35A2663A9572789AF2B4756D6B6376CC91B8D7853",
+                     "SizeBytes":  26593097,
+                     "DownloadSizeText":  "25,4 MB",
+                     "VersionDisplay":  "Son Surum: v1.1.2  •  25,4 MB"
                  }
              ],
     "RetiredApps":  [
