@@ -1,5 +1,5 @@
 {
-    "CatalogVersion":  "2026.12.09.1511",
+    "CatalogVersion":  "2026.12.09.1514",
     "ClientLatestVersion":  "2.3.8",
     "ClientDownloadUrl":  "https://github.com/alphankilicaslan/AlpTogether/releases/latest/download/AlpTogether.exe",
     "GlobalAnnouncement":  "AlpTogether v2.3.8 Yayında! Tüm ekosistem uygulamaları (AlpNet Pulse v2.4.6, AlpFinans v1.1.2, AlphaGravity v1.1.2, AlphaJarvis v1.1.2, AlpRust+ v1.2.2, JarvisAnti v1.1.5, AlpGesture v1.5.1, AlpHands VR v1.0.2) güvenlik, kararlılık ve performans güncellemeleriyle yenilendi.",
@@ -15,7 +15,7 @@
                      "AccentColorHex":  "#1E88E5",
                      "IconPackUri":  "pack://application:,,,/Assets/AppIcons/alpnet_official.png",
                      "LatestVersion":  "2.4.6",
-                     "ReleaseDate":  "2 Kasım 2026",
+                     "ReleaseDate":  "9 Aralık 2026",
                      "PackageType":  0,
                      "PreferredHybridMode":  0,
                      "DirectDownloadUrl":  "https://github.com/alphankilicaslan/AlpNet/releases/download/Update/AlpNet.Pulse.exe",
@@ -49,6 +49,22 @@
                      "HasCustomInstaller":  true,
                      "HybridBadgeText":  "HİBRİT KURULUM (Setup + Doğrudan)",
                      "PatchNotes":  [
+                                        {
+                                            "AppName":  "AlpNet Pulse",
+                                            "AppId":  "alpnet-pulse",
+                                            "AppIconUri":  "",
+                                            "Version":  "2.4.6",
+                                            "ReleaseDate":  "9 Aralık 2026",
+                                            "Title":  "AlpNet Pulse v2.4.6 — Wi-Fi Kanal Analizi, Sürücü Güvenliği \u0026 Kararlılık Güncellemesi",
+                                            "Tag":  "KARARLILIK \u0026 GÜVENLİK",
+                                            "Changes":  [
+                                                            "Wi-Fi kanal çakışma analizinde bant gruplama hatası ve radar taramasında sıfıra bölme/null riskleri giderildi.",
+                                                            "Sürücü yedekleme/geri yükleme (pnputil/expand) çağrıları güvenli ArgumentList ve dizin doğrulamasıyla güçlendirildi.",
+                                                            "Lisans yönetimi, WMI/USB cihaz taraması, DNS kontrolü ve ağ istatistikleri için thread-güvenli kilitler ve zaman aşımı korumaları eklendi.",
+                                                            "64+ mantıksal çekirdekli işlemcilerde çekirdek maskesi taşma hatası ve toast zamanlayıcı sızıntısı düzeltildi."
+                                                        ],
+                                            "ImageUrl":  null
+                                        },
                                         {
                                             "AppName":  "",
                                             "AppId":  "",
@@ -144,7 +160,7 @@
                      "AccentColorHex":  "#00C853",
                      "IconPackUri":  "pack://application:,,,/Assets/AppIcons/alpfinans_official.png",
                      "LatestVersion":  "1.1.2",
-                     "ReleaseDate":  "19 Ekim 2026",
+                     "ReleaseDate":  "9 Aralık 2026",
                      "PackageType":  1,
                      "PreferredHybridMode":  2,
                      "DirectDownloadUrl":  "https://github.com/alphankilicaslan/AlpFinans/releases/latest/download/AlpFinans.exe",
@@ -175,6 +191,22 @@
                      "HasCustomInstaller":  false,
                      "HybridBadgeText":  "DOĞRUDAN PAKET",
                      "PatchNotes":  [
+                                        {
+                                            "AppName":  "AlpFinans",
+                                            "AppId":  "alpfinans",
+                                            "AppIconUri":  "",
+                                            "Version":  "1.1.2",
+                                            "ReleaseDate":  "9 Aralık 2026",
+                                            "Title":  "AlpFinans v1.1.2 — Atomik Veritabanı İşlemleri, TCMB Kur Düzeltmesi \u0026 Web Arayüz Koruması",
+                                            "Tag":  "KARARLILIK \u0026 GÜVENLİK",
+                                            "Changes":  [
+                                                            "SQLite veritabanı bağlantıları timeout/kilit korumasıyla güncellendi; vergi tahakkuku ödeme işaretlemesi atomik hale getirildi.",
+                                                            "TCMB canlı kur çekme akışındaki önbellek çakışması giderildi; OCR ve masaüstü tarayıcı için thread kilitleri eklendi.",
+                                                            "Masaüstü penceresindeki GDI ikon (HICON) sızıntısı ve fatura kaydetme yol kontrolü düzeltildi.",
+                                                            "Web arayüzünde arama/simülasyon istekleri için AbortController + debounce ve çift tıklama koruması eklendi."
+                                                        ],
+                                            "ImageUrl":  null
+                                        },
                                         {
                                             "AppName":  "",
                                             "AppId":  "",
@@ -234,7 +266,7 @@
                      "AccentColorHex":  "#FF6D00",
                      "IconPackUri":  "pack://application:,,,/Assets/AppIcons/alphagravity_official.png",
                      "LatestVersion":  "1.1.2",
-                     "ReleaseDate":  "19 Ekim 2026",
+                     "ReleaseDate":  "9 Aralık 2026",
                      "PackageType":  1,
                      "PreferredHybridMode":  2,
                      "DirectDownloadUrl":  "https://github.com/alphankilicaslan/AlphaGravity/releases/latest/download/AlphaGravity.exe",
@@ -267,6 +299,22 @@
                      "HasCustomInstaller":  false,
                      "HybridBadgeText":  "DOĞRUDAN PAKET",
                      "PatchNotes":  [
+                                        {
+                                            "AppName":  "AlphaGravity",
+                                            "AppId":  "alphagravity",
+                                            "AppIconUri":  "",
+                                            "Version":  "1.1.2",
+                                            "ReleaseDate":  "9 Aralık 2026",
+                                            "Title":  "AlphaGravity v1.1.2 — Eşzamanlılık Koruması, Atomik Bilgi Grafiği \u0026 Bellek İyileştirmeleri",
+                                            "Tag":  "KARARLILIK \u0026 GÜVENLİK",
+                                            "Changes":  [
+                                                            "Bilgi grafiği (KnowledgeGraphManager) işlemleri şirket bazlı kilit ve atomik dosya yazımıyla korundu.",
+                                                            "Veritabanı tersine mühendislik ve güvenli sorgularda SQLite tablo adı doğrulaması ve anlık bağlantı kilidi serbest bırakma eklendi.",
+                                                            "Yerel LLM/Eğitim süreçlerinde pipe deadlock riskleri giderildi; PDF dışa aktarımında grafik/belge kaynak sızıntıları kapatıldı.",
+                                                            "Ses köprüsü (VoiceBridge/VoiceStudio) için model yükleme kilidi, geçici dosya temizliği ve asenkron transkripsiyon iyileştirmeleri yapıldı."
+                                                        ],
+                                            "ImageUrl":  null
+                                        },
                                         {
                                             "AppName":  "",
                                             "AppId":  "",
@@ -327,7 +375,7 @@
                      "AccentColorHex":  "#D84315",
                      "IconPackUri":  "pack://application:,,,/Assets/AppIcons/alprust_official.png",
                      "LatestVersion":  "1.2.2",
-                     "ReleaseDate":  "14 Kasım 2026",
+                     "ReleaseDate":  "9 Aralık 2026",
                      "PackageType":  1,
                      "PreferredHybridMode":  2,
                      "DirectDownloadUrl":  "https://github.com/alphankilicaslan/AlpRustPlus/releases/latest/download/AlpRust+.exe",
@@ -354,6 +402,22 @@
                      "HasCustomInstaller":  false,
                      "HybridBadgeText":  "DOĞRUDAN PAKET",
                      "PatchNotes":  [
+                                        {
+                                            "AppName":  "AlpRust+",
+                                            "AppId":  "alprust-plus",
+                                            "AppIconUri":  "",
+                                            "Version":  "1.2.2",
+                                            "ReleaseDate":  "9 Aralık 2026",
+                                            "Title":  "AlpRust+ v1.2.2 — Otomasyon Kural Düzeltmeleri, Tauri Kilit İyileştirmesi \u0026 Arayüz Kararlılığı",
+                                            "Tag":  "KARARLILIK \u0026 GÜVENLİK",
+                                            "Changes":  [
+                                                            "TC upkeep otomasyonunda birden fazla kuralın aynı TC üzerinde tetiklenmesini engelleyen döngü hatası ve StorageMonitor durum bozulması giderildi.",
+                                                            "Tauri arka ucunda disk yazma işlemleri RwLock yazma kilidi dışına (spawn_blocking) taşınarak gecikme azaltıldı.",
+                                                            "GeneticsTab ve IntelTab üzerinde eski isteklerin güncel sonuçları ezmesi önlendi; event listener bellek sızıntıları kapatıldı.",
+                                                            "MCP araçlarında acil üs savunması ve akıllı anahtar durum senkronizasyonu iyileştirildi."
+                                                        ],
+                                            "ImageUrl":  null
+                                        },
                                         {
                                             "AppName":  "",
                                             "AppId":  "",
@@ -485,7 +549,7 @@
                      "AccentColorHex":  "#2563EB",
                      "IconPackUri":  "pack://application:,,,/Assets/AppIcons/jarvisanti_official.png",
                      "LatestVersion":  "1.1.5",
-                     "ReleaseDate":  "24 Kasım 2026",
+                     "ReleaseDate":  "9 Aralık 2026",
                      "PackageType":  1,
                      "PreferredHybridMode":  2,
                      "DirectDownloadUrl":  "https://github.com/alphankilicaslan/JarvisAnti/releases/latest/download/JarvisAnti.exe",
@@ -510,6 +574,22 @@
                      "HasCustomInstaller":  false,
                      "HybridBadgeText":  "DOĞRUDAN PAKET",
                      "PatchNotes":  [
+                                        {
+                                            "AppName":  "JarvisAnti",
+                                            "AppId":  "jarvisanti",
+                                            "AppIconUri":  "",
+                                            "Version":  "1.1.5",
+                                            "ReleaseDate":  "9 Aralık 2026",
+                                            "Title":  "JarvisAnti v1.1.5 — Thread Güvenliği, GDI/Process Temizliği \u0026 Büyük Log Optimizasyonu",
+                                            "Tag":  "KARARLILIK \u0026 GÜVENLİK",
+                                            "Changes":  [
+                                                            "Silero VAD, OpenWakeWord, Sherpa KWS ve Laya doğrulayıcı motorlarına çoklu thread (RLock) koruması eklendi.",
+                                                            "Tekil örnek (Mutex) kontrolünde yükseltilmiş süreç erişim hatası, GDI ekran yakalama sızıntısı ve zombi süreç kontrolleri düzeltildi.",
+                                                            "Kayıt sihirbazı, Laya kalibrasyon ve sistem tepsisi diyaloglarında Qt worker yaşam döngüsü temizlendi.",
+                                                            "Log görüntüleyici büyük dosyalarda tüm dosyayı yüklemek yerine son 256 KB\u0027lık bölümü okuyacak şekilde hızlandırıldı."
+                                                        ],
+                                            "ImageUrl":  null
+                                        },
                                         {
                                             "AppName":  "JarvisAnti",
                                             "AppId":  "jarvisanti",
@@ -572,7 +652,7 @@
                      "AccentColorHex":  "#00D2FF",
                      "IconPackUri":  "pack://application:,,,/Assets/AppIcons/alpgesture_official.png",
                      "LatestVersion":  "1.5.1",
-                     "ReleaseDate":  "3 Aralık 2026",
+                     "ReleaseDate":  "9 Aralık 2026",
                      "PackageType":  1,
                      "PreferredHybridMode":  2,
                      "DirectDownloadUrl":  "https://github.com/alphankilicaslan/AlpGesture/releases/latest/download/AlpGesture.exe",
@@ -597,6 +677,21 @@
                      "HasCustomInstaller":  false,
                      "HybridBadgeText":  "DOĞRUDAN PAKET",
                      "PatchNotes":  [
+                                        {
+                                            "AppName":  "AlpGesture",
+                                            "AppId":  "alpgesture",
+                                            "AppIconUri":  "",
+                                            "Version":  "1.5.1",
+                                            "ReleaseDate":  "9 Aralık 2026",
+                                            "Title":  "AlpGesture v1.5.1 — Kamera/Model Thread Güvenliği, Atomik Ayarlar \u0026 Arayüz Düzeltmeleri",
+                                            "Tag":  "KARARLILIK \u0026 GÜVENLİK",
+                                            "Changes":  [
+                                                            "El takibi ve özel poz eğitiminde kamera yapılandırma kilidi, npz kaynak kapatma ve atomik dosya yazımı eklendi.",
+                                                            "Arka plan aksiyonlarından gelen duraklatma ve air-mouse geçişleri Qt sinyalleriyle güvenli şekilde ana thread\u0027e taşındı.",
+                                                            "HUD, mini bildirim ve hologram panellerinde QPainter/sinyal/diyalog kaynak temizlikleri tamamlandı."
+                                                        ],
+                                            "ImageUrl":  null
+                                        },
                                         {
                                             "AppName":  "AlpGesture",
                                             "AppId":  "alpgesture",
@@ -643,7 +738,7 @@
                      "AccentColorHex":  "#10B981",
                      "IconPackUri":  "pack://application:,,,/Assets/AppIcons/alphandsvr_official.png",
                      "LatestVersion":  "1.0.2",
-                     "ReleaseDate":  "3 Aralık 2026",
+                     "ReleaseDate":  "9 Aralık 2026",
                      "PackageType":  1,
                      "PreferredHybridMode":  2,
                      "DirectDownloadUrl":  "https://github.com/alphankilicaslan/AlpHandsVR/releases/latest/download/AlpHandsVR.exe",
@@ -668,6 +763,21 @@
                      "HasCustomInstaller":  false,
                      "HybridBadgeText":  "DOĞRUDAN PAKET",
                      "PatchNotes":  [
+                                        {
+                                            "AppName":  "AlpHands VR",
+                                            "AppId":  "alphands-vr",
+                                            "AppIconUri":  "",
+                                            "Version":  "1.0.2",
+                                            "ReleaseDate":  "9 Aralık 2026",
+                                            "Title":  "AlpHands VR v1.0.2 — Three.js Bellek Temizliği, Fizik/Ağ Kararlılığı \u0026 Kamera Yarış Koruması",
+                                            "Tag":  "KARARLILIK \u0026 GÜVENLİK",
+                                            "Changes":  [
+                                                            "Oyuncu avatarı, el ağları, hologram sahnesi ve sihir efektleri için Three.js geometri/materyal dispose() zinciri eklendi.",
+                                                            "Çok oyunculu WebSocket bağlantılarında eski soket olaylarına karşı koruma ve fizik dünyasında tutma (grab) kısıtı temizliği sağlandı.",
+                                                            "El takibi worker/kamera başlatma yarış durumları sıralı kimlik doğrulamasıyla giderildi; masaüstü WebView2 yükleme koruması eklendi."
+                                                        ],
+                                            "ImageUrl":  null
+                                        },
                                         {
                                             "AppName":  "AlpHands VR",
                                             "AppId":  "alphands-vr",
@@ -714,7 +824,7 @@
                      "AccentColorHex":  "#38BDF8",
                      "IconPackUri":  "pack://application:,,,/Assets/AppIcons/jarvisanti_official.png",
                      "LatestVersion":  "1.1.2",
-                     "ReleaseDate":  "8 Aralık 2026",
+                     "ReleaseDate":  "9 Aralık 2026",
                      "PackageType":  1,
                      "PreferredHybridMode":  2,
                      "DirectDownloadUrl":  "https://github.com/alphankilicaslan/AlphaJarvis/releases/latest/download/AlphaJarvis.exe",
@@ -738,6 +848,22 @@
                      "HasCustomInstaller":  false,
                      "HybridBadgeText":  "DOĞRUDAN PAKET",
                      "PatchNotes":  [
+                                        {
+                                            "AppName":  "AlphaJarvis",
+                                            "AppId":  "alphajarvis",
+                                            "AppIconUri":  "",
+                                            "Version":  "1.1.2",
+                                            "ReleaseDate":  "9 Aralık 2026",
+                                            "Title":  "AlphaJarvis v1.1.2 — Canlı Ses/Ajan Kararlılığı, Akışlı Dosya Okuma \u0026 Bellek Güvenliği",
+                                            "Tag":  "KARARLILIK \u0026 GÜVENLİK",
+                                            "Changes":  [
+                                                            "Gemini Live bağlantısında idempotent kapatma kilidi, API anahtarı redaksiyonu, bozuk Base64 ses parçası toleransı ve oturum iptal iyileştirmeleri yapıldı.",
+                                                            "Ana pencerede async void hata yakalama, CancellationTokenSource yaşam döngüsü, global kısayol HwndSource temizliği ve SiriOrb NaN koruması eklendi.",
+                                                            "WebFetch için 5 MB akışlı indirme + 30 sn timeout ve büyük dosyalarda ReadFile akışlı okuma desteği eklendi.",
+                                                            "Süreç kapatmada PID üzerinden kritik sistem süreci doğrulaması ve Audio/VAD/WakeWord null/taşma korumaları sağlandı."
+                                                        ],
+                                            "ImageUrl":  null
+                                        },
                                         {
                                             "AppName":  "",
                                             "AppId":  "",
