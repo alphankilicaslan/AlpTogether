@@ -1,5 +1,5 @@
 {
-    "CatalogVersion":  "2026.12.09.1514",
+    "CatalogVersion":  "2026.12.15.0355",
     "ClientLatestVersion":  "2.3.8",
     "ClientDownloadUrl":  "https://github.com/alphankilicaslan/AlpTogether/releases/latest/download/AlpTogether.exe",
     "GlobalAnnouncement":  "AlpTogether v2.3.8 Yayında! Tüm ekosistem uygulamaları (AlpNet Pulse v2.4.6, AlpFinans v1.1.2, AlphaGravity v1.1.2, AlphaJarvis v1.1.2, AlpRust+ v1.2.2, JarvisAnti v1.1.5, AlpGesture v1.5.1, AlpHands VR v1.0.2) güvenlik, kararlılık ve performans güncellemeleriyle yenilendi.",
@@ -14,7 +14,7 @@
                      "HighlightText":  "HİBRİT KURULUM DESTEKLİ (AlpNet.Setup.exe + Doğrudan Paket Senkronizasyonu)",
                      "AccentColorHex":  "#1E88E5",
                      "IconPackUri":  "pack://application:,,,/Assets/AppIcons/alpnet_official.png",
-                     "LatestVersion":  "2.4.6",
+                     "LatestVersion":  "2.4.7",
                      "ReleaseDate":  "9 Aralık 2026",
                      "PackageType":  0,
                      "PreferredHybridMode":  0,
@@ -144,10 +144,10 @@
                      "SelectedHybridModeDescription":  "Birleşik Hibrit Mod: Setup ve uygulama dosyalarını AlpTogether içinde otomatik kurar ve doğrular.",
                      "PrimaryButtonText":  "HEMEN YÜKLE",
                      "StateBadgeText":  "BULUTTA MEVCUT",
-                     "ExpectedSha256":  "7BB72008A173646F3E209DD135F6D2E52DAAEE12B23A0C28890C479796DC71A2",
-                     "SizeBytes":  25228997,
+                     "ExpectedSha256":  "B12AFD2B9A766092505C66391D09357CE88FF8941A562BB7FECDA838B6C64F28",
+                     "SizeBytes":  25257669,
                      "DownloadSizeText":  "24,1 MB",
-                     "VersionDisplay":  "Son Surum: v2.4.6  •  24,1 MB"
+                     "VersionDisplay":  "Son Surum: v2.4.7  •  24,1 MB"
                  },
                  {
                      "Id":  "alpfinans",
