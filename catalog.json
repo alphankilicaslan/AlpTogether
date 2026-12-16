@@ -1,5 +1,5 @@
 {
-    "CatalogVersion":  "2026.12.16.0920",
+    "CatalogVersion":  "2026.12.16.1227",
     "ClientLatestVersion":  "2.3.11",
     "ClientDownloadUrl":  "https://github.com/alphankilicaslan/AlpTogether/releases/latest/download/AlpTogether.exe",
     "GlobalAnnouncement":  "AlpTogether v2.3.11 yayında! Yeni oyun: Son Tren v0.1.1 — arkadaşlarınla co-op zombi tren savunması. Kurmak için önce AlpTogether\u0027ı güncelle.",
@@ -18,19 +18,37 @@
                                                 "MyProject2-Win64-Development"
                                             ],
                      "RequiresDotNet9":  false,
-                     "ExpectedSha256":  "18E3D4947496458285661A93FF8A03E87CE0C401B9B62C65E93E70D23420F469",
+                     "ExpectedSha256":  "DBAC3041F42F47583659A560BC4FB9B94FE9A8F79A879EF01954DEAFFBE170CB",
                      "AccentColorHex":  "#E53935",
-                     "LatestVersion":  "0.1.1",
-                     "DownloadSizeText":  "539 MB",
+                     "LatestVersion":  "0.4.0",
+                     "DownloadSizeText":  "344 MB",
                      "GitHubRepoUrl":  "https://github.com/alphankilicaslan/SonTren",
                      "ReleaseDate":  "16 Aralık 2026",
                      "PreferredHybridMode":  2,
-                     "DirectDownloadUrl":  "https://github.com/alphankilicaslan/SonTren/releases/download/v0.1.1/SonTren-Setup.exe",
+                     "DirectDownloadUrl":  "https://github.com/alphankilicaslan/SonTren/releases/download/v0.4.0/SonTren-Setup.exe",
                      "PackageType":  3,
                      "InstallerSilentArgs":  "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP-",
                      "HighlightText":  "CO-OP ZOMBİ TREN SAVUNMASI",
-                     "SizeBytes":  565141950,
+                     "SizeBytes":  361020439,
                      "PatchNotes":  [
+                                        {
+                                            "AppName":  "Son Tren",
+                                            "AppId":  "son-tren",
+                                            "AppIconUri":  "",
+                                            "Version":  "0.4.0",
+                                            "ReleaseDate":  "16 Aralık 2026",
+                                            "Title":  "Son Tren v0.4.0 — Kartlar, tren geliştirme, rota seçimi, labirent istasyonlar",
+                                            "Tag":  "GÜNCELLEME",
+                                            "ImageUrl":  null,
+                                            "Changes":  [
+                                                            "Seviye kartları: her istasyondan sonra 3 kart, 30 kart, üç nadirlik.",
+                                                            "Hurda ve para; 6 tren geliştirmesi ve tüccar istasyonu.",
+                                                            "Rota oylaması: Depo, Klinik, Tüccar, Bilinmeyen, Riskli, Radyasyon.",
+                                                            "Labirent istasyonlar: duvar arkası görünmez, uyuyan zombiler.",
+                                                            "İkonlu arayüz, elde silah, kutu açma halkası, ESC ses ve görüntü ayarları, pause oylaması.",
+                                                            "Yanaşınca zombilerin kaybolması ve birlikte taşımada yükün düşmesi düzeltildi."
+                                                        ]
+                                        },
                                         {
                                             "AppName":  "Son Tren",
                                             "AppId":  "son-tren",
