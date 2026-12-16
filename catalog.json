@@ -1,8 +1,8 @@
 {
-    "CatalogVersion":  "2026.12.16.1307",
-    "ClientLatestVersion":  "2.3.11",
+    "CatalogVersion":  "2026.12.16.1630",
+    "ClientLatestVersion":  "2.3.12",
     "ClientDownloadUrl":  "https://github.com/alphankilicaslan/AlpTogether/releases/latest/download/AlpTogether.exe",
-    "GlobalAnnouncement":  "AlpTogether v2.3.11 yayında! Yeni oyun: Son Tren v0.1.1 — arkadaşlarınla co-op zombi tren savunması. Kurmak için önce AlpTogether\u0027ı güncelle.",
+    "GlobalAnnouncement":  "AlpTogether v2.3.12 yayında! Güncellemelerde artık sadece değişen dosyalar iniyor. Son Tren v0.5.1: büyük içerik güncellemesi.",
     "Apps":  [
                  {
                      "Id":  "son-tren",
