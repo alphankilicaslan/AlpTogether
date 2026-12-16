@@ -1,5 +1,5 @@
 {
-    "CatalogVersion":  "2026.12.16.1227",
+    "CatalogVersion":  "2026.12.16.1307",
     "ClientLatestVersion":  "2.3.11",
     "ClientDownloadUrl":  "https://github.com/alphankilicaslan/AlpTogether/releases/latest/download/AlpTogether.exe",
     "GlobalAnnouncement":  "AlpTogether v2.3.11 yayında! Yeni oyun: Son Tren v0.1.1 — arkadaşlarınla co-op zombi tren savunması. Kurmak için önce AlpTogether\u0027ı güncelle.",
@@ -18,19 +18,49 @@
                                                 "MyProject2-Win64-Development"
                                             ],
                      "RequiresDotNet9":  false,
-                     "ExpectedSha256":  "DBAC3041F42F47583659A560BC4FB9B94FE9A8F79A879EF01954DEAFFBE170CB",
+                     "ExpectedSha256":  "60551F0EA1A7448E873C09AFA245FD625578D4D5CCD30FEBBF2144C8EF964223",
                      "AccentColorHex":  "#E53935",
-                     "LatestVersion":  "0.4.0",
-                     "DownloadSizeText":  "344 MB",
+                     "LatestVersion":  "0.4.2",
+                     "DownloadSizeText":  "345 MB",
                      "GitHubRepoUrl":  "https://github.com/alphankilicaslan/SonTren",
                      "ReleaseDate":  "16 Aralık 2026",
                      "PreferredHybridMode":  2,
-                     "DirectDownloadUrl":  "https://github.com/alphankilicaslan/SonTren/releases/download/v0.4.0/SonTren-Setup.exe",
+                     "DirectDownloadUrl":  "https://github.com/alphankilicaslan/SonTren/releases/download/v0.4.2/SonTren-Setup.exe",
                      "PackageType":  3,
                      "InstallerSilentArgs":  "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP-",
                      "HighlightText":  "CO-OP ZOMBİ TREN SAVUNMASI",
-                     "SizeBytes":  361020439,
+                     "SizeBytes":  361739988,
                      "PatchNotes":  [
+                                        {
+                                            "AppName":  "Son Tren",
+                                            "AppId":  "son-tren",
+                                            "AppIconUri":  "",
+                                            "Version":  "0.4.2",
+                                            "ReleaseDate":  "16 Aralık 2026",
+                                            "Title":  "Son Tren v0.4.2 — Kart seçme çökmesi düzeltildi",
+                                            "Tag":  "GÜNCELLEME",
+                                            "ImageUrl":  null,
+                                            "Changes":  [
+                                                            "Özellik kartı seçince oyunun çökmesi düzeltildi."
+                                                        ]
+                                        },
+                                        {
+                                            "AppName":  "Son Tren",
+                                            "AppId":  "son-tren",
+                                            "AppIconUri":  "",
+                                            "Version":  "0.4.1",
+                                            "ReleaseDate":  "16 Aralık 2026",
+                                            "Title":  "Son Tren v0.4.1 — Yeni karakterler ve düzeltmeler",
+                                            "Tag":  "GÜNCELLEME",
+                                            "ImageUrl":  null,
+                                            "Changes":  [
+                                                            "Yeni karakter ve zombi modelleri, lobide 3D önizleme.",
+                                                            "Sopayı boşa sallayınca vurma sesi gelmiyor.",
+                                                            "Labirentte duvarlar inmiyor, gizli bölge örtüleri düzeltildi.",
+                                                            "Radyasyon istasyonu ödülleri artırıldı.",
+                                                            "Tren geliştirme her yerde; ekranda Envanter ve Treni geliştir düğmeleri."
+                                                        ]
+                                        },
                                         {
                                             "AppName":  "Son Tren",
                                             "AppId":  "son-tren",
