@@ -1,9 +1,54 @@
 {
-    "CatalogVersion":  "2026.12.15.0355",
-    "ClientLatestVersion":  "2.3.8",
+    "CatalogVersion":  "2026.12.16.0920",
+    "ClientLatestVersion":  "2.3.11",
     "ClientDownloadUrl":  "https://github.com/alphankilicaslan/AlpTogether/releases/latest/download/AlpTogether.exe",
-    "GlobalAnnouncement":  "AlpTogether v2.3.8 Yayında! Tüm ekosistem uygulamaları (AlpNet Pulse v2.4.6, AlpFinans v1.1.2, AlphaGravity v1.1.2, AlphaJarvis v1.1.2, AlpRust+ v1.2.2, JarvisAnti v1.1.5, AlpGesture v1.5.1, AlpHands VR v1.0.2) güvenlik, kararlılık ve performans güncellemeleriyle yenilendi.",
+    "GlobalAnnouncement":  "AlpTogether v2.3.11 yayında! Yeni oyun: Son Tren v0.1.1 — arkadaşlarınla co-op zombi tren savunması. Kurmak için önce AlpTogether\u0027ı güncelle.",
     "Apps":  [
+                 {
+                     "Id":  "son-tren",
+                     "Name":  "Son Tren",
+                     "IconPackUri":  "pack://application:,,,/Assets/AppIcons/sontren_official.png",
+                     "Subtitle":  "Üstten bakışlı çok oyunculu zombi hayatta kalma",
+                     "Category":  "Oyun",
+                     "Description":  "Hareket halindeki treni savun, istasyonlarda malzeme topla ve Steam üzerinden arkadaşlarınla aynı sefere katıl.",
+                     "ExecutableName":  "MyProject2.exe",
+                     "DefaultInstallSubFolder":  "SonTren",
+                     "ProcessNamesToKill":  [
+                                                "MyProject2",
+                                                "MyProject2-Win64-Development"
+                                            ],
+                     "RequiresDotNet9":  false,
+                     "ExpectedSha256":  "18E3D4947496458285661A93FF8A03E87CE0C401B9B62C65E93E70D23420F469",
+                     "AccentColorHex":  "#E53935",
+                     "LatestVersion":  "0.1.1",
+                     "DownloadSizeText":  "539 MB",
+                     "GitHubRepoUrl":  "https://github.com/alphankilicaslan/SonTren",
+                     "ReleaseDate":  "16 Aralık 2026",
+                     "PreferredHybridMode":  2,
+                     "DirectDownloadUrl":  "https://github.com/alphankilicaslan/SonTren/releases/download/v0.1.1/SonTren-Setup.exe",
+                     "PackageType":  3,
+                     "InstallerSilentArgs":  "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP-",
+                     "HighlightText":  "CO-OP ZOMBİ TREN SAVUNMASI",
+                     "SizeBytes":  565141950,
+                     "PatchNotes":  [
+                                        {
+                                            "AppName":  "Son Tren",
+                                            "AppId":  "son-tren",
+                                            "AppIconUri":  "",
+                                            "Version":  "0.1.1",
+                                            "ReleaseDate":  "16 Aralık 2026",
+                                            "Title":  "Son Tren v0.1.1 — Gerçek sesler, yeni kutu ve kasa, ESC düzeltmesi",
+                                            "Tag":  "GÜNCELLEME",
+                                            "ImageUrl":  null,
+                                            "Changes":  [
+                                                            "Silah, zombi, tahta, cam ve tren sesleri gerçek CC0 kayıtlarla değiştirildi.",
+                                                            "Kutu 1 dakikada, kasa anahtarla 10 saniyede, hırsızla 2 dakikada açılıyor.",
+                                                            "Kutu, kasa, ağaç ve çimen modelleri detaylandırıldı.",
+                                                            "ESC menüsü oyunu dondurmuyor; karakter seçiminde sınıf özellikleri görünüyor."
+                                                        ]
+                                        }
+                                    ]
+                 },
                  {
                      "Id":  "alpnet-pulse",
                      "Name":  "AlpNet Pulse",
