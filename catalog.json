@@ -1,5 +1,5 @@
 {
-    "CatalogVersion":  "2026.12.16.1651",
+    "CatalogVersion":  "2026.12.16.1759",
     "ClientLatestVersion":  "2.3.13",
     "ClientDownloadUrl":  "https://github.com/alphankilicaslan/AlpTogether/releases/latest/download/AlpTogether.exe",
     "GlobalAnnouncement":  "AlpTogether v2.3.13 yayında! Güncellemelerde sadece değişen dosyalar iniyor; Son Tren çökerse log otomatik iletiliyor. Son Tren v0.5.1 yayında.",
@@ -18,19 +18,35 @@
                                                 "MyProject2-Win64-Development"
                                             ],
                      "RequiresDotNet9":  false,
-                     "ExpectedSha256":  "D93443D56B9D9829298E1DB09DEEDB19E894C7CFC64C50C347538E61963AC29C",
+                     "ExpectedSha256":  "FC1DD0AAC22F693805D97BF397453617DE6C3BB4F426EA989CAAF35886FBA71F",
                      "AccentColorHex":  "#E53935",
-                     "LatestVersion":  "0.5.1",
+                     "LatestVersion":  "0.5.2",
                      "DownloadSizeText":  "315 MB",
                      "GitHubRepoUrl":  "https://github.com/alphankilicaslan/SonTren",
                      "ReleaseDate":  "16 Aralık 2026",
                      "PreferredHybridMode":  2,
-                     "DirectDownloadUrl":  "https://github.com/alphankilicaslan/SonTren/releases/download/v0.5.1/SonTren-Setup.exe",
+                     "DirectDownloadUrl":  "https://github.com/alphankilicaslan/SonTren/releases/download/v0.5.2/SonTren-Setup.exe",
                      "PackageType":  3,
                      "InstallerSilentArgs":  "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP-",
                      "HighlightText":  "CO-OP ZOMBİ TREN SAVUNMASI",
-                     "SizeBytes":  330326361,
+                     "SizeBytes":  330333762,
                      "PatchNotes":  [
+                                        {
+                                            "AppName":  "Son Tren",
+                                            "AppId":  "son-tren",
+                                            "AppIconUri":  "",
+                                            "Version":  "0.5.2",
+                                            "ReleaseDate":  "16 Aralık 2026",
+                                            "Title":  "Son Tren v0.5.2 — Yeni ana menü ve düzeltmeler",
+                                            "Tag":  "GÜNCELLEME",
+                                            "ImageUrl":  null,
+                                            "Changes":  [
+                                                            "Ana menü ve lobi baştan tasarlandı.",
+                                                            "Koşarken kol animasyonu ve sopa tutuşu düzeltildi.",
+                                                            "Vuruşlardaki anlık donma kaldırıldı.",
+                                                            "Tren arızasında tamir noktasına artık gidilebiliyor."
+                                                        ]
+                                        },
                                         {
                                             "AppName":  "Son Tren",
                                             "AppId":  "son-tren",
@@ -119,19 +135,27 @@
                      "DeltaPatches":  [
                                           {
                                               "FromVersion":  "0.4.2",
-                                              "Url":  "https://github.com/alphankilicaslan/SonTren/releases/download/v0.5.1/SonTren-Patch-0.4.2-to-0.5.1.alppatch",
-                                              "Sha256":  "7384EF6D9632B2E2C5BC91706E57D993E12D42E6B848554738FADFCD4046B7A6",
-                                              "SizeBytes":  21979444,
+                                              "Url":  "https://github.com/alphankilicaslan/SonTren/releases/download/v0.5.2/SonTren-Patch-0.4.2-to-0.5.2.alppatch",
+                                              "Sha256":  "B431F8914B12A7331775846E267A5D33C9C506A5429A8A47BF595BA4DE27922A",
+                                              "SizeBytes":  21915884,
                                               "ProbePath":  "MyProject2\\Binaries\\Win64\\MyProject2.exe",
                                               "ProbeSha256":  "41A18DA86C3481EFB92C2D38CB26CFF0F2C10E8D7955DC495B6FAF3ABB52B8CB"
                                           },
                                           {
                                               "FromVersion":  "0.5.0",
-                                              "Url":  "https://github.com/alphankilicaslan/SonTren/releases/download/v0.5.1/SonTren-Patch-0.5.0-to-0.5.1.alppatch",
-                                              "Sha256":  "B0CCEBCDC9FC3DB13061E6A09FA9D8BD6331C2893651E77D21047B0F0EF36B4F",
-                                              "SizeBytes":  13818534,
+                                              "Url":  "https://github.com/alphankilicaslan/SonTren/releases/download/v0.5.2/SonTren-Patch-0.5.0-to-0.5.2.alppatch",
+                                              "Sha256":  "9FF095F1949230AE81920E05A3A2EE015E0389475E2B40F1351098CF8B02488A",
+                                              "SizeBytes":  13861297,
                                               "ProbePath":  "MyProject2\\Binaries\\Win64\\MyProject2.exe",
                                               "ProbeSha256":  "85E8B6408AAB5356AB3E7215897CB6A9814EE0A12B07F470F889927252253DA8"
+                                          },
+                                          {
+                                              "FromVersion":  "0.5.1",
+                                              "Url":  "https://github.com/alphankilicaslan/SonTren/releases/download/v0.5.2/SonTren-Patch-0.5.1-to-0.5.2.alppatch",
+                                              "Sha256":  "82A7B7C057DF351C4D303CB71189F808A7FB536692D86FA2CC4C8571D660DC11",
+                                              "SizeBytes":  8548097,
+                                              "ProbePath":  "MyProject2\\Binaries\\Win64\\MyProject2.exe",
+                                              "ProbeSha256":  "4E54A803C12FA803C2432692D8A0E38EA6EDEEFFE9DDF0E7BC0B96520DB58C08"
                                           }
                                       ]
                  },
