@@ -1,5 +1,5 @@
 {
-    "CatalogVersion":  "2026.12.19.0114",
+    "CatalogVersion":  "2026.12.19.0155",
     "ClientLatestVersion":  "2.3.16",
     "ClientDownloadUrl":  "https://github.com/alphankilicaslan/AlpTogether/releases/latest/download/AlpTogether.exe",
     "GlobalAnnouncement":  "AlpTogether v2.3.16 yayında! Yeni Rust uygulamaları: AlpSnip (oyunlarda çalışan PrtSc), AlpZip (çift tıkla ayıkla + hızlı kopyalama) ve AlpSearch (Bing\u0027siz anında arama).",
@@ -1174,7 +1174,7 @@
                      "HighlightText":  "OYUNDA PRTSC + ANINDA PANO + BÖLGE SEÇİMİ",
                      "AccentColorHex":  "#F43F5E",
                      "IconPackUri":  "pack://application:,,,/Assets/AppIcons/alpsnip_official.png",
-                     "LatestVersion":  "1.0.0",
+                     "LatestVersion":  "1.0.1",
                      "ReleaseDate":  "19 Aralık 2026",
                      "PackageType":  1,
                      "PreferredHybridMode":  2,
@@ -1199,6 +1199,22 @@
                      "HasCustomInstaller":  false,
                      "HybridBadgeText":  "DOĞRUDAN PAKET",
                      "PatchNotes":  [
+                                        {
+                                            "AppName":  "AlpSnip",
+                                            "AppId":  "alpsnip",
+                                            "AppIconUri":  "",
+                                            "Version":  "1.0.1",
+                                            "ReleaseDate":  "19 Aralık 2026",
+                                            "Title":  "AlpSnip v1.0.1 — Oyun Koruması ve Çökme Kalkanı",
+                                            "Tag":  "İYİLEŞTİRME",
+                                            "Changes":  [
+                                                            "Çökerse kendini yeniden başlatır; PrtSc çalışmaya devam eder.",
+                                                            "Oyun içinde ekran görüntüsü alırken ekrana hiçbir şey çizilmez.",
+                                                            "Çökme kalkanı güçlendirildi: yerel çökmeler (erişim ihlali) de yakalanıp loglanıyor.",
+                                                            "Tam ekran oyun sırasında hata penceresi, bildirim ve güncelleme yeniden başlatması çıkmıyor; oyundan sonra gösteriliyor."
+                                                        ],
+                                            "ImageUrl":  null
+                                        },
                                         {
                                             "AppName":  "AlpSnip",
                                             "AppId":  "alpsnip",
@@ -1231,10 +1247,10 @@
                      "SelectedHybridModeDescription":  "Doğrudan Paket Modu: AlpSnip.exe dosyasını doğrudan indirir ve doğrular.",
                      "PrimaryButtonText":  "HEMEN YÜKLE",
                      "StateBadgeText":  "BULUTTA MEVCUT",
-                     "ExpectedSha256":  "A7968C9D9214B13A240B62EC86BC1D59F44B3C1198015A4B32BB687909C09CB8",
-                     "SizeBytes":  2999296,
+                     "ExpectedSha256":  "4737CFB06E64FB9DFA53D1E3CB88DC2FEAD42818FA3831E6F8633C2C45E6475B",
+                     "SizeBytes":  3019264,
                      "DownloadSizeText":  "2,9 MB",
-                     "VersionDisplay":  "Son Surum: v1.0.0  •  2,9 MB"
+                     "VersionDisplay":  "Son Surum: v1.0.1  •  2,9 MB"
                  },
                  {
                      "Id":  "alpzip",
@@ -1271,6 +1287,22 @@
                      "HasCustomInstaller":  false,
                      "HybridBadgeText":  "DOĞRUDAN PAKET",
                      "PatchNotes":  [
+                                        {
+                                            "AppName":  "AlpZip",
+                                            "AppId":  "alpzip",
+                                            "AppIconUri":  "",
+                                            "Version":  "1.0.1",
+                                            "ReleaseDate":  "19 Aralık 2026",
+                                            "Title":  "AlpZip v1.0.1 — Oyun Koruması ve Çökme Kalkanı",
+                                            "Tag":  "İYİLEŞTİRME",
+                                            "Changes":  [
+                                                            "Sıkıştırma hızlandırıldı: küçük dosyalarda 2,5 kat, varsayılan hızlı seviye (~500 MB/sn).",
+                                                            "Ayarlara \"Maksimum sıkıştırma\" seçeneği eklendi.",
+                                                            "Çökme kalkanı güçlendirildi: yerel çökmeler (erişim ihlali) de yakalanıp loglanıyor.",
+                                                            "Tam ekran oyun sırasında hata penceresi, bildirim ve güncelleme yeniden başlatması çıkmıyor; oyundan sonra gösteriliyor."
+                                                        ],
+                                            "ImageUrl":  null
+                                        },
                                         {
                                             "AppName":  "AlpZip",
                                             "AppId":  "alpzip",
@@ -1343,6 +1375,22 @@
                      "HasCustomInstaller":  false,
                      "HybridBadgeText":  "DOĞRUDAN PAKET",
                      "PatchNotes":  [
+                                        {
+                                            "AppName":  "AlpSearch",
+                                            "AppId":  "alpsearch",
+                                            "AppIconUri":  "",
+                                            "Version":  "1.0.2",
+                                            "ReleaseDate":  "19 Aralık 2026",
+                                            "Title":  "AlpSearch v1.0.2 — Oyun Koruması ve Çökme Kalkanı",
+                                            "Tag":  "İYİLEŞTİRME",
+                                            "Changes":  [
+                                                            "Çökerse arka planda kendini yeniden başlatır.",
+                                                            "Güncellemeler artık 6 saatte bir de denetleniyor.",
+                                                            "Çökme kalkanı güçlendirildi: yerel çökmeler (erişim ihlali) de yakalanıp loglanıyor.",
+                                                            "Tam ekran oyun sırasında hata penceresi, bildirim ve güncelleme yeniden başlatması çıkmıyor; oyundan sonra gösteriliyor."
+                                                        ],
+                                            "ImageUrl":  null
+                                        },
                                         {
                                             "AppName":  "AlpSearch",
                                             "AppId":  "alpsearch",
