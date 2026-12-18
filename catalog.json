@@ -1,6 +1,6 @@
 {
-    "CatalogVersion":  "2026.12.19.0113",
-    "ClientLatestVersion":  "2.3.15",
+    "CatalogVersion":  "2026.12.19.0114",
+    "ClientLatestVersion":  "2.3.16",
     "ClientDownloadUrl":  "https://github.com/alphankilicaslan/AlpTogether/releases/latest/download/AlpTogether.exe",
     "GlobalAnnouncement":  "AlpTogether v2.3.16 yayında! Yeni Rust uygulamaları: AlpSnip (oyunlarda çalışan PrtSc), AlpZip (çift tıkla ayıkla + hızlı kopyalama) ve AlpSearch (Bing\u0027siz anında arama).",
     "Apps":  [
