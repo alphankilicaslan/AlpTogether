@@ -1,5 +1,5 @@
 {
-    "CatalogVersion":  "2026.12.19.0112",
+    "CatalogVersion":  "2026.12.19.0113",
     "ClientLatestVersion":  "2.3.15",
     "ClientDownloadUrl":  "https://github.com/alphankilicaslan/AlpTogether/releases/latest/download/AlpTogether.exe",
     "GlobalAnnouncement":  "AlpTogether v2.3.16 yayında! Yeni Rust uygulamaları: AlpSnip (oyunlarda çalışan PrtSc), AlpZip (çift tıkla ayıkla + hızlı kopyalama) ve AlpSearch (Bing\u0027siz anında arama).",
@@ -1318,7 +1318,7 @@
                      "HighlightText":  "MİLİSANİYEDE ARAMA + BING YOK + WIN+S",
                      "AccentColorHex":  "#06B6D4",
                      "IconPackUri":  "pack://application:,,,/Assets/AppIcons/alpsearch_official.png",
-                     "LatestVersion":  "1.0.0",
+                     "LatestVersion":  "1.0.1",
                      "ReleaseDate":  "19 Aralık 2026",
                      "PackageType":  1,
                      "PreferredHybridMode":  2,
@@ -1343,6 +1343,20 @@
                      "HasCustomInstaller":  false,
                      "HybridBadgeText":  "DOĞRUDAN PAKET",
                      "PatchNotes":  [
+                                        {
+                                            "AppName":  "AlpSearch",
+                                            "AppId":  "alpsearch",
+                                            "AppIconUri":  "",
+                                            "Version":  "1.0.1",
+                                            "ReleaseDate":  "19 Aralık 2026",
+                                            "Title":  "AlpSearch v1.0.1 — Dosya Bilgisi Düzeltmesi",
+                                            "Tag":  "DÜZELTME",
+                                            "Changes":  [
+                                                            "Exe dosya özelliklerindeki Türkçe karakterler düzeltildi.",
+                                                            "Tam ekran oyun sırasında bildirim ve güncelleme yeniden başlatması ertelenir."
+                                                        ],
+                                            "ImageUrl":  null
+                                        },
                                         {
                                             "AppName":  "AlpSearch",
                                             "AppId":  "alpsearch",
@@ -1375,10 +1389,10 @@
                      "SelectedHybridModeDescription":  "Doğrudan Paket Modu: AlpSearch.exe dosyasını doğrudan indirir ve doğrular.",
                      "PrimaryButtonText":  "HEMEN YÜKLE",
                      "StateBadgeText":  "BULUTTA MEVCUT",
-                     "ExpectedSha256":  "2034AFBFF8B135F78D6523A1EE96276DA4EEE602BD9A252BAE3E1A08110B2C89",
+                     "ExpectedSha256":  "09B14DD9A4FFFF085ECF4E6C5933D91A724F27E755908AEB4DC6A366C8D188AC",
                      "SizeBytes":  3847680,
                      "DownloadSizeText":  "3,7 MB",
-                     "VersionDisplay":  "Son Surum: v1.0.0  •  3,7 MB"
+                     "VersionDisplay":  "Son Surum: v1.0.1  •  3,7 MB"
                  }
              ],
     "RetiredApps":  [
