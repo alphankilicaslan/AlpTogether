@@ -1375,10 +1375,10 @@
                      "SelectedHybridModeDescription":  "Doğrudan Paket Modu: AlpSearch.exe dosyasını doğrudan indirir ve doğrular.",
                      "PrimaryButtonText":  "HEMEN YÜKLE",
                      "StateBadgeText":  "BULUTTA MEVCUT",
-                     "ExpectedSha256":  "",
-                     "SizeBytes":  0,
-                     "DownloadSizeText":  "",
-                     "VersionDisplay":  "Son Surum: v1.0.0"
+                     "ExpectedSha256":  "2034AFBFF8B135F78D6523A1EE96276DA4EEE602BD9A252BAE3E1A08110B2C89",
+                     "SizeBytes":  3847680,
+                     "DownloadSizeText":  "3,7 MB",
+                     "VersionDisplay":  "Son Surum: v1.0.0  •  3,7 MB"
                  }
              ],
     "RetiredApps":  [
