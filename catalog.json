@@ -1,8 +1,8 @@
 {
-    "CatalogVersion":  "2026.12.18.2041",
+    "CatalogVersion":  "2026.12.19.0112",
     "ClientLatestVersion":  "2.3.15",
     "ClientDownloadUrl":  "https://github.com/alphankilicaslan/AlpTogether/releases/latest/download/AlpTogether.exe",
-    "GlobalAnnouncement":  "AlpTogether v2.3.15 yayında! Yeni: AlpUDF v1.0.2 — UYAP UDF belgelerini anında açın, yazdırın, PDF\u0027e aktarın; e-imza bilgisi ve sayfa numaraları.",
+    "GlobalAnnouncement":  "AlpTogether v2.3.16 yayında! Yeni Rust uygulamaları: AlpSnip (oyunlarda çalışan PrtSc), AlpZip (çift tıkla ayıkla + hızlı kopyalama) ve AlpSearch (Bing\u0027siz anında arama).",
     "Apps":  [
                  {
                      "Id":  "son-tren",
@@ -1163,6 +1163,222 @@
                      "SizeBytes":  1273344,
                      "DownloadSizeText":  "1,2 MB",
                      "VersionDisplay":  "Son Surum: v1.0.2  •  1,2 MB"
+                 },
+                 {
+                     "Id":  "alpsnip",
+                     "Name":  "AlpSnip",
+                     "Subtitle":  "Oyunlarda da Çalışan Işık Hızında Ekran Alıntısı",
+                     "Category":  "Sistem \u0026 Yardımcı Araç",
+                     "Developer":  "Alphan Kılıçaslan",
+                     "Description":  "PrtSc tuşunu devralır: tam ekran oyunlarda bile oyunu küçültmeden anında ekran görüntüsü alır, panoya kopyalar ve Resimler\\Ekran Görüntüleri klasörüne kaydeder. Masaüstünde bölge, pencere veya tüm ekran seçimi; Shift/Ctrl/Alt+PrtSc kısayolları; yönetici olarak çalışan oyunlar için yükseltilmiş mod. Rust ile yazıldı, 15 MB altı RAM.",
+                     "HighlightText":  "OYUNDA PRTSC + ANINDA PANO + BÖLGE SEÇİMİ",
+                     "AccentColorHex":  "#F43F5E",
+                     "IconPackUri":  "pack://application:,,,/Assets/AppIcons/alpsnip_official.png",
+                     "LatestVersion":  "1.0.0",
+                     "ReleaseDate":  "19 Aralık 2026",
+                     "PackageType":  1,
+                     "PreferredHybridMode":  2,
+                     "DirectDownloadUrl":  "https://github.com/alphankilicaslan/AlpSnip/releases/latest/download/AlpSnip.exe",
+                     "InstallerDownloadUrl":  "",
+                     "InstallerSilentArgs":  "/auto",
+                     "FirebaseStateUrl":  "",
+                     "GitHubRepoUrl":  "https://github.com/alphankilicaslan/AlpSnip",
+                     "ExecutableName":  "AlpSnip.exe",
+                     "InstallerFileName":  "",
+                     "DefaultInstallSubFolder":  "AlpSnip",
+                     "CandidateExistingPaths":  [
+
+                                                ],
+                     "ProcessNamesToKill":  [
+                                                "AlpSnip"
+                                            ],
+                     "CompanionFiles":  [
+
+                                        ],
+                     "RequiresDotNet9":  false,
+                     "HasCustomInstaller":  false,
+                     "HybridBadgeText":  "DOĞRUDAN PAKET",
+                     "PatchNotes":  [
+                                        {
+                                            "AppName":  "AlpSnip",
+                                            "AppId":  "alpsnip",
+                                            "AppIconUri":  "",
+                                            "Version":  "1.0.0",
+                                            "ReleaseDate":  "19 Aralık 2026",
+                                            "Title":  "AlpSnip v1.0.0 — İlk Yayın",
+                                            "Tag":  "YENİ UYGULAMA",
+                                            "Changes":  [
+                                                            "PrtSc tam ekran oyunlarda oyunu küçültmeden anında ekran görüntüsü alır (WGC → DXGI → GDI yedekli yakalama).",
+                                                            "Masaüstünde dondurulmuş ekranda bölge seçimi, tek tıkla pencere, sağ tıkla tüm ekran.",
+                                                            "Görüntü hem panoya kopyalanır hem Resimler\\Ekran Görüntüleri klasörüne PNG olarak kaydedilir; odak çalmayan bildirim.",
+                                                            "Shift/Ctrl/Alt+PrtSc kısayolları, Windows\u0027un PrtSc→Ekran Alıntısı eşlemesini otomatik devre dışı bırakma.",
+                                                            "AlpTogether otomatik güncelleme ve log entegrasyonu."
+                                                        ],
+                                            "ImageUrl":  null
+                                        }
+                                    ],
+                     "IsInstalled":  false,
+                     "InstalledVersion":  "-",
+                     "InstallPath":  "",
+                     "UpdateAvailable":  false,
+                     "IsRunning":  false,
+                     "IsBusy":  false,
+                     "ProgressPercent":  0,
+                     "StatusText":  "Hazır",
+                     "SpeedText":  "",
+                     "HealthStatus":  "Doğrulanmadı",
+                     "SelectedHybridMode":  0,
+                     "SelectedHybridModeDescription":  "Doğrudan Paket Modu: AlpSnip.exe dosyasını doğrudan indirir ve doğrular.",
+                     "PrimaryButtonText":  "HEMEN YÜKLE",
+                     "StateBadgeText":  "BULUTTA MEVCUT",
+                     "ExpectedSha256":  "A7968C9D9214B13A240B62EC86BC1D59F44B3C1198015A4B32BB687909C09CB8",
+                     "SizeBytes":  2999296,
+                     "DownloadSizeText":  "2,9 MB",
+                     "VersionDisplay":  "Son Surum: v1.0.0  •  2,9 MB"
+                 },
+                 {
+                     "Id":  "alpzip",
+                     "Name":  "AlpZip",
+                     "Subtitle":  "Tek Tıkla Ayıkla \u0026 Aç, Hızlı Sıkıştırma ve Hızlı Kopyalama",
+                     "Category":  "Sistem \u0026 Yardımcı Araç",
+                     "Developer":  "Alphan Kılıçaslan",
+                     "Description":  "İndirdiğiniz .zip dosyasını açtığınız anda yanına ayıklar ve klasörü açar — sihirbaz yok, masaüstüne sürüklemek yok. ZIP, 7z, RAR, TAR, GZ, XZ, ZST desteği; çok çekirdekli ayıklama ve sıkıştırma; tek klasörlü arşivlerde çift klasör oluşturmaz. Sağ tık menüsünde Hızlı kopyala / Hızlı taşı / Buraya yapıştır ile Explorer\u0027dan çok daha hızlı paralel kopyalama.",
+                     "HighlightText":  "ÇİFT TIKLA AYIKLA + PARALEL KOPYALAMA",
+                     "AccentColorHex":  "#F59E0B",
+                     "IconPackUri":  "pack://application:,,,/Assets/AppIcons/alpzip_official.png",
+                     "LatestVersion":  "1.0.0",
+                     "ReleaseDate":  "19 Aralık 2026",
+                     "PackageType":  1,
+                     "PreferredHybridMode":  2,
+                     "DirectDownloadUrl":  "https://github.com/alphankilicaslan/AlpZip/releases/latest/download/AlpZip.exe",
+                     "InstallerDownloadUrl":  "",
+                     "InstallerSilentArgs":  "/auto",
+                     "FirebaseStateUrl":  "",
+                     "GitHubRepoUrl":  "https://github.com/alphankilicaslan/AlpZip",
+                     "ExecutableName":  "AlpZip.exe",
+                     "InstallerFileName":  "",
+                     "DefaultInstallSubFolder":  "AlpZip",
+                     "CandidateExistingPaths":  [
+
+                                                ],
+                     "ProcessNamesToKill":  [
+                                                "AlpZip"
+                                            ],
+                     "CompanionFiles":  [
+
+                                        ],
+                     "RequiresDotNet9":  false,
+                     "HasCustomInstaller":  false,
+                     "HybridBadgeText":  "DOĞRUDAN PAKET",
+                     "PatchNotes":  [
+                                        {
+                                            "AppName":  "AlpZip",
+                                            "AppId":  "alpzip",
+                                            "AppIconUri":  "",
+                                            "Version":  "1.0.0",
+                                            "ReleaseDate":  "19 Aralık 2026",
+                                            "Title":  "AlpZip v1.0.0 — İlk Yayın",
+                                            "Tag":  "YENİ UYGULAMA",
+                                            "Changes":  [
+                                                            "ZIP/7z/RAR/TAR/GZ/XZ/ZST arşivleri çift tıklayınca yanına ayıklanır ve klasör açılır.",
+                                                            "Tek üst klasörlü arşivlerde iç içe klasör oluşmaz, var olan klasörün üzerine asla yazılmaz.",
+                                                            "Çok çekirdekli ZIP sıkıştırma ve ayıklama, zip-slip koruması, Türkçe dosya adı kodlaması.",
+                                                            "Hızlı kopyala / Hızlı taşı / Buraya yapıştır: küçük dosyalarda paralel, büyük dosyalarda büyük tamponlu kopyalama.",
+                                                            "AlpTogether otomatik güncelleme ve log entegrasyonu."
+                                                        ],
+                                            "ImageUrl":  null
+                                        }
+                                    ],
+                     "IsInstalled":  false,
+                     "InstalledVersion":  "-",
+                     "InstallPath":  "",
+                     "UpdateAvailable":  false,
+                     "IsRunning":  false,
+                     "IsBusy":  false,
+                     "ProgressPercent":  0,
+                     "StatusText":  "Hazır",
+                     "SpeedText":  "",
+                     "HealthStatus":  "Doğrulanmadı",
+                     "SelectedHybridMode":  0,
+                     "SelectedHybridModeDescription":  "Doğrudan Paket Modu: AlpZip.exe dosyasını doğrudan indirir ve doğrular.",
+                     "PrimaryButtonText":  "HEMEN YÜKLE",
+                     "StateBadgeText":  "BULUTTA MEVCUT",
+                     "ExpectedSha256":  "",
+                     "SizeBytes":  0,
+                     "DownloadSizeText":  "",
+                     "VersionDisplay":  "Son Surum: v1.0.0"
+                 },
+                 {
+                     "Id":  "alpsearch",
+                     "Name":  "AlpSearch",
+                     "Subtitle":  "Windows Arama Yerine Anında Dosya ve Uygulama Arama",
+                     "Category":  "Sistem \u0026 Yardımcı Araç",
+                     "Developer":  "Alphan Kılıçaslan",
+                     "Description":  "NTFS dosya tablosunu doğrudan okuyarak tüm diskte yazarken sonuç verir; Bing yok, reklam yok. Uygulamalar, Ayarlar sayfaları, hesap makinesi ve dosyalar tek pencerede. Alt+Space veya Win+S ile açılır; Türkçe karakter duyarsız arama (calisma → Çalışma), ext:pdf ve klasör: filtreleri, sık kullanılanları öne alan sıralama.",
+                     "HighlightText":  "MİLİSANİYEDE ARAMA + BING YOK + WIN+S",
+                     "AccentColorHex":  "#06B6D4",
+                     "IconPackUri":  "pack://application:,,,/Assets/AppIcons/alpsearch_official.png",
+                     "LatestVersion":  "1.0.0",
+                     "ReleaseDate":  "19 Aralık 2026",
+                     "PackageType":  1,
+                     "PreferredHybridMode":  2,
+                     "DirectDownloadUrl":  "https://github.com/alphankilicaslan/AlpSearch/releases/latest/download/AlpSearch.exe",
+                     "InstallerDownloadUrl":  "",
+                     "InstallerSilentArgs":  "/auto",
+                     "FirebaseStateUrl":  "",
+                     "GitHubRepoUrl":  "https://github.com/alphankilicaslan/AlpSearch",
+                     "ExecutableName":  "AlpSearch.exe",
+                     "InstallerFileName":  "",
+                     "DefaultInstallSubFolder":  "AlpSearch",
+                     "CandidateExistingPaths":  [
+
+                                                ],
+                     "ProcessNamesToKill":  [
+                                                "AlpSearch"
+                                            ],
+                     "CompanionFiles":  [
+
+                                        ],
+                     "RequiresDotNet9":  false,
+                     "HasCustomInstaller":  false,
+                     "HybridBadgeText":  "DOĞRUDAN PAKET",
+                     "PatchNotes":  [
+                                        {
+                                            "AppName":  "AlpSearch",
+                                            "AppId":  "alpsearch",
+                                            "AppIconUri":  "",
+                                            "Version":  "1.0.0",
+                                            "ReleaseDate":  "19 Aralık 2026",
+                                            "Title":  "AlpSearch v1.0.0 — İlk Yayın",
+                                            "Tag":  "YENİ UYGULAMA",
+                                            "Changes":  [
+                                                            "NTFS MFT + USN günlüğüyle tüm diskte yazarken anında sonuç.",
+                                                            "Uygulamalar, Ayarlar sayfaları ve hesap makinesi dosyaların üstünde.",
+                                                            "Alt+Space ve Win+S kısayolu, Türkçe karakter duyarsız arama, ext:/klasör: filtreleri.",
+                                                            "Ctrl+Enter klasörde göster, Ctrl+Shift+Enter yönetici olarak çalıştır, Ctrl+C yolu kopyala.",
+                                                            "AlpTogether otomatik güncelleme ve log entegrasyonu."
+                                                        ],
+                                            "ImageUrl":  null
+                                        }
+                                    ],
+                     "IsInstalled":  false,
+                     "InstalledVersion":  "-",
+                     "InstallPath":  "",
+                     "UpdateAvailable":  false,
+                     "IsRunning":  false,
+                     "IsBusy":  false,
+                     "ProgressPercent":  0,
+                     "StatusText":  "Hazır",
+                     "SpeedText":  "",
+                     "HealthStatus":  "Doğrulanmadı",
+                     "SelectedHybridMode":  0,
+                     "SelectedHybridModeDescription":  "Doğrudan Paket Modu: AlpSearch.exe dosyasını doğrudan indirir ve doğrular.",
+                     "PrimaryButtonText":  "HEMEN YÜKLE",
+                     "StateBadgeText":  "BULUTTA MEVCUT",
+                     "ExpectedSha256":  "",
+                     "SizeBytes":  0,
+                     "DownloadSizeText":  "",
+                     "VersionDisplay":  "Son Surum: v1.0.0"
                  }
              ],
     "RetiredApps":  [
