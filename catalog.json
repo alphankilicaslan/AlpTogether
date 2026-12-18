@@ -1,5 +1,5 @@
 {
-    "CatalogVersion":  "2026.12.18.1957",
+    "CatalogVersion":  "2026.12.18.2017",
     "ClientLatestVersion":  "2.3.13",
     "ClientDownloadUrl":  "https://github.com/alphankilicaslan/AlpTogether/releases/latest/download/AlpTogether.exe",
     "GlobalAnnouncement":  "AlpTogether v2.3.13 yayında! Güncellemelerde sadece değişen dosyalar iniyor; Son Tren çökerse log otomatik iletiliyor. Son Tren v0.5.1 yayında.",
@@ -1071,7 +1071,7 @@
                      "HighlightText":  "0,3 SN AÇILIŞ + A4 SAYFA + PDF/YAZDIR",
                      "AccentColorHex":  "#2563EB",
                      "IconPackUri":  "pack://application:,,,/Assets/AppIcons/alpudf_official.png",
-                     "LatestVersion":  "1.0.0",
+                     "LatestVersion":  "1.0.1",
                      "ReleaseDate":  "18 Aralık 2026",
                      "PackageType":  1,
                      "PreferredHybridMode":  2,
@@ -1129,10 +1129,10 @@
                      "SelectedHybridModeDescription":  "Doğrudan Paket Modu: AlpHandsVR.exe dosyasını doğrudan indirir ve doğrular.",
                      "PrimaryButtonText":  "HEMEN YÜKLE",
                      "StateBadgeText":  "BULUTTA MEVCUT",
-                     "ExpectedSha256":  "245EDE9A99437ADDBAF61D5C5AD876AC95926E49796B0D93EDE3A5971DBFFE38",
-                     "SizeBytes":  489984,
+                     "ExpectedSha256":  "B86FC38AE818C343F7874F3534F0D23E3A6737A68BA8CDF9BD248F3BFF4DDAC9",
+                     "SizeBytes":  494080,
                      "DownloadSizeText":  "0,5 MB",
-                     "VersionDisplay":  "Son Surum: v1.0.0  •  0,5 MB"
+                     "VersionDisplay":  "Son Surum: v1.0.1  •  0,5 MB"
                  }
              ],
     "RetiredApps":  [
