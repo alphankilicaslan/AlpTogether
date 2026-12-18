@@ -1,8 +1,8 @@
 {
-    "CatalogVersion":  "2026.12.18.2034",
+    "CatalogVersion":  "2026.12.18.2041",
     "ClientLatestVersion":  "2.3.14",
     "ClientDownloadUrl":  "https://github.com/alphankilicaslan/AlpTogether/releases/latest/download/AlpTogether.exe",
-    "GlobalAnnouncement":  "AlpTogether v2.3.13 yayında! Güncellemelerde sadece değişen dosyalar iniyor; Son Tren çökerse log otomatik iletiliyor. Son Tren v0.5.1 yayında.",
+    "GlobalAnnouncement":  "AlpTogether v2.3.15 yayında! Yeni: AlpUDF v1.0.2 — UYAP UDF belgelerini anında açın, yazdırın, PDF\u0027e aktarın; e-imza bilgisi ve sayfa numaraları.",
     "Apps":  [
                  {
                      "Id":  "son-tren",
@@ -1071,7 +1071,7 @@
                      "HighlightText":  "0,3 SN AÇILIŞ + A4 SAYFA + PDF/YAZDIR",
                      "AccentColorHex":  "#2563EB",
                      "IconPackUri":  "pack://application:,,,/Assets/AppIcons/alpudf_official.png",
-                     "LatestVersion":  "1.0.1",
+                     "LatestVersion":  "1.0.2",
                      "ReleaseDate":  "18 Aralık 2026",
                      "PackageType":  1,
                      "PreferredHybridMode":  2,
@@ -1097,6 +1097,22 @@
                      "HasCustomInstaller":  false,
                      "HybridBadgeText":  "DOĞRUDAN PAKET",
                      "PatchNotes":  [
+                                        {
+                                            "AppName":  "AlpUDF",
+                                            "AppId":  "alpudf",
+                                            "AppIconUri":  "",
+                                            "Version":  "1.0.2",
+                                            "ReleaseDate":  "18 Aralık 2026",
+                                            "Title":  "AlpUDF v1.0.2 — Sayfa Başına Üst/Alt Bilgi, Sayfa Numarası \u0026 e-İmza Bilgisi",
+                                            "Tag":  "YENİ ÖZELLİK",
+                                            "Changes":  [
+                                                            "Üst ve alt bilgi UYAP\u0027taki gibi her sayfada tekrarlanıyor; sayfa numaraları (1 / 5) ekranda, çıktıda ve PDF\u0027te.",
+                                                            "e-İmza: imzalayanların adı, imza zamanı ve sertifika bilgisi alt çubukta; tıklayınca ayrıntılar.",
+                                                            "UYAP doğrulama kodu gösteriliyor ve tek tıkla kopyalanıyor.",
+                                                            "Akış görünümünde kenarlıksız tablolarda görünen soluk ızgara çizgileri kaldırıldı."
+                                                        ],
+                                            "ImageUrl":  null
+                                        },
                                         {
                                             "AppName":  "AlpUDF",
                                             "AppId":  "alpudf",
@@ -1143,10 +1159,10 @@
                      "SelectedHybridModeDescription":  "Doğrudan Paket Modu: AlpHandsVR.exe dosyasını doğrudan indirir ve doğrular.",
                      "PrimaryButtonText":  "HEMEN YÜKLE",
                      "StateBadgeText":  "BULUTTA MEVCUT",
-                     "ExpectedSha256":  "B86FC38AE818C343F7874F3534F0D23E3A6737A68BA8CDF9BD248F3BFF4DDAC9",
-                     "SizeBytes":  494080,
-                     "DownloadSizeText":  "0,5 MB",
-                     "VersionDisplay":  "Son Surum: v1.0.1  •  0,5 MB"
+                     "ExpectedSha256":  "20A8689395697176EB2DBDD347FDA70801486136CA14BE89C2A0FE38F281F654",
+                     "SizeBytes":  1273344,
+                     "DownloadSizeText":  "1,2 MB",
+                     "VersionDisplay":  "Son Surum: v1.0.2  •  1,2 MB"
                  }
              ],
     "RetiredApps":  [
