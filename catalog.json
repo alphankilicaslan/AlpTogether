@@ -1350,7 +1350,7 @@
                      "HighlightText":  "MİLİSANİYEDE ARAMA + BING YOK + WIN+S",
                      "AccentColorHex":  "#06B6D4",
                      "IconPackUri":  "pack://application:,,,/Assets/AppIcons/alpsearch_official.png",
-                     "LatestVersion":  "1.0.1",
+                     "LatestVersion":  "1.0.2",
                      "ReleaseDate":  "19 Aralık 2026",
                      "PackageType":  1,
                      "PreferredHybridMode":  2,
@@ -1437,10 +1437,10 @@
                      "SelectedHybridModeDescription":  "Doğrudan Paket Modu: AlpSearch.exe dosyasını doğrudan indirir ve doğrular.",
                      "PrimaryButtonText":  "HEMEN YÜKLE",
                      "StateBadgeText":  "BULUTTA MEVCUT",
-                     "ExpectedSha256":  "09B14DD9A4FFFF085ECF4E6C5933D91A724F27E755908AEB4DC6A366C8D188AC",
-                     "SizeBytes":  3847680,
+                     "ExpectedSha256":  "74E62E6EC15817C6B54FA9D62D17F634FC7A59189A9F6C08BFF705FE2696872B",
+                     "SizeBytes":  3871232,
                      "DownloadSizeText":  "3,7 MB",
-                     "VersionDisplay":  "Son Surum: v1.0.1  •  3,7 MB"
+                     "VersionDisplay":  "Son Surum: v1.0.2  •  3,7 MB"
                  }
              ],
     "RetiredApps":  [
