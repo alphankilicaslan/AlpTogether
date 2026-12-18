@@ -1,6 +1,6 @@
 {
-    "CatalogVersion":  "2026.12.18.2017",
-    "ClientLatestVersion":  "2.3.13",
+    "CatalogVersion":  "2026.12.18.2034",
+    "ClientLatestVersion":  "2.3.14",
     "ClientDownloadUrl":  "https://github.com/alphankilicaslan/AlpTogether/releases/latest/download/AlpTogether.exe",
     "GlobalAnnouncement":  "AlpTogether v2.3.13 yayında! Güncellemelerde sadece değişen dosyalar iniyor; Son Tren çökerse log otomatik iletiliyor. Son Tren v0.5.1 yayında.",
     "Apps":  [
@@ -1097,6 +1097,20 @@
                      "HasCustomInstaller":  false,
                      "HybridBadgeText":  "DOĞRUDAN PAKET",
                      "PatchNotes":  [
+                                        {
+                                            "AppName":  "AlpUDF",
+                                            "AppId":  "alpudf",
+                                            "AppIconUri":  "",
+                                            "Version":  "1.0.1",
+                                            "ReleaseDate":  "18 Aralık 2026",
+                                            "Title":  "AlpUDF v1.0.1 — Resim ve e-İmza Mührü Desteği",
+                                            "Tag":  "DÜZELTME",
+                                            "Changes":  [
+                                                            "Belgelerdeki resimler ve e-imza mühürleri artık ekranda, yazdırmada ve PDF\u0027te görünüyor.",
+                                                            "Uygulamaya özellikleri deneyen bir test UDF üreticisi eklendi."
+                                                        ],
+                                            "ImageUrl":  null
+                                        },
                                         {
                                             "AppName":  "AlpUDF",
                                             "AppId":  "alpudf",
