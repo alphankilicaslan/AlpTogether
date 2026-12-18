@@ -1,5 +1,5 @@
 {
-    "CatalogVersion":  "2026.12.18.1946",
+    "CatalogVersion":  "2026.12.18.1957",
     "ClientLatestVersion":  "2.3.13",
     "ClientDownloadUrl":  "https://github.com/alphankilicaslan/AlpTogether/releases/latest/download/AlpTogether.exe",
     "GlobalAnnouncement":  "AlpTogether v2.3.13 yayında! Güncellemelerde sadece değişen dosyalar iniyor; Son Tren çökerse log otomatik iletiliyor. Son Tren v0.5.1 yayında.",
@@ -1060,6 +1060,79 @@
                      "SizeBytes":  26593097,
                      "DownloadSizeText":  "25,4 MB",
                      "VersionDisplay":  "Son Surum: v1.1.2  •  25,4 MB"
+                 },
+                 {
+                     "Id":  "alpudf",
+                     "Name":  "AlpUDF",
+                     "Subtitle":  "Işık Hızında UYAP UDF Görüntüleyici, Yazdırma \u0026 PDF",
+                     "Category":  "Ofis \u0026 Belge",
+                     "Developer":  "Alphan Kılıçaslan",
+                     "Description":  "UYAP UDF belgelerini (mahkeme, icra, e-imzalı evrak) ~0,3 saniyede açar. Gerçek A4 sayfa görünümü, tablolar ve e-imza görselleri, yazdırma, tek tıkla PDF\u0027e aktarma, belgede arama, klasördeki UDF\u0027ler arasında gezinme ve çift tıkla açma desteği. .NET kurulu değilse arka planda sessizce hazırlanır.",
+                     "HighlightText":  "0,3 SN AÇILIŞ + A4 SAYFA + PDF/YAZDIR",
+                     "AccentColorHex":  "#2563EB",
+                     "IconPackUri":  "pack://application:,,,/Assets/AppIcons/alpudf_official.png",
+                     "LatestVersion":  "1.0.0",
+                     "ReleaseDate":  "18 Aralık 2026",
+                     "PackageType":  1,
+                     "PreferredHybridMode":  2,
+                     "DirectDownloadUrl":  "https://github.com/alphankilicaslan/AlpUDF/releases/latest/download/AlpUDF.exe",
+                     "InstallerDownloadUrl":  "",
+                     "InstallerSilentArgs":  "/auto",
+                     "FirebaseStateUrl":  "",
+                     "GitHubRepoUrl":  "https://github.com/alphankilicaslan/AlpUDF",
+                     "ExecutableName":  "AlpUDF.exe",
+                     "InstallerFileName":  "",
+                     "DefaultInstallSubFolder":  "AlpUDF",
+                     "CandidateExistingPaths":  [
+
+                                                ],
+                     "ProcessNamesToKill":  [
+                                                "AlpUDF",
+                                                "AlpUDF.App"
+                                            ],
+                     "CompanionFiles":  [
+
+                                        ],
+                     "RequiresDotNet9":  false,
+                     "HasCustomInstaller":  false,
+                     "HybridBadgeText":  "DOĞRUDAN PAKET",
+                     "PatchNotes":  [
+                                        {
+                                            "AppName":  "AlpUDF",
+                                            "AppId":  "alpudf",
+                                            "AppIconUri":  "",
+                                            "Version":  "1.0.0",
+                                            "ReleaseDate":  "18 Aralık 2026",
+                                            "Title":  "AlpUDF v1.0.0 — İlk Yayın",
+                                            "Tag":  "YENİ UYGULAMA",
+                                            "Changes":  [
+                                                            "UDF (ZIP ve ham XML) belgeleri tablolar, e-imza görselleri ve biçimleriyle ~0,3 sn\u0027de açılır.",
+                                                            "Gerçek A4 sayfa görünümü + metin seçmek için akış görünümü; yakınlaştırma ve sayfaya sığdırma.",
+                                                            "Yazdırma (sayfa aralığı) ve Windows\u0027un PDF yazıcısıyla tek tıkla PDF\u0027e aktarma.",
+                                                            "Belgede arama, son açılanlar, klasördeki UDF\u0027ler arasında Alt+←/→ ile gezinme, .udf çift tıkla açma.",
+                                                            ".NET 9 yoksa yönetici izni istemeden arka planda kurulum; AlpTogether otomatik güncelleme ve log entegrasyonu."
+                                                        ],
+                                            "ImageUrl":  null
+                                        }
+                                    ],
+                     "IsInstalled":  false,
+                     "InstalledVersion":  "-",
+                     "InstallPath":  "",
+                     "UpdateAvailable":  false,
+                     "IsRunning":  false,
+                     "IsBusy":  false,
+                     "ProgressPercent":  0,
+                     "StatusText":  "Hazır",
+                     "SpeedText":  "",
+                     "HealthStatus":  "Doğrulanmadı",
+                     "SelectedHybridMode":  0,
+                     "SelectedHybridModeDescription":  "Doğrudan Paket Modu: AlpHandsVR.exe dosyasını doğrudan indirir ve doğrular.",
+                     "PrimaryButtonText":  "HEMEN YÜKLE",
+                     "StateBadgeText":  "BULUTTA MEVCUT",
+                     "ExpectedSha256":  "245EDE9A99437ADDBAF61D5C5AD876AC95926E49796B0D93EDE3A5971DBFFE38",
+                     "SizeBytes":  489984,
+                     "DownloadSizeText":  "0,5 MB",
+                     "VersionDisplay":  "Son Surum: v1.0.0  •  0,5 MB"
                  }
              ],
     "RetiredApps":  [
