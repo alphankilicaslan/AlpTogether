@@ -1,5 +1,5 @@
 {
-    "CatalogVersion":  "2026.12.19.0159",
+    "CatalogVersion":  "2026.12.19.0228",
     "ClientLatestVersion":  "2.3.16",
     "ClientDownloadUrl":  "https://github.com/alphankilicaslan/AlpTogether/releases/latest/download/AlpTogether.exe",
     "GlobalAnnouncement":  "AlpTogether v2.3.16 yayında! Yeni Rust uygulamaları: AlpSnip (oyunlarda çalışan PrtSc), AlpZip (çift tıkla ayıkla + hızlı kopyalama) ve AlpSearch (Bing\u0027siz anında arama).",
@@ -190,8 +190,8 @@
                      "HighlightText":  "HİBRİT KURULUM DESTEKLİ (AlpNet.Setup.exe + Doğrudan Paket Senkronizasyonu)",
                      "AccentColorHex":  "#1E88E5",
                      "IconPackUri":  "pack://application:,,,/Assets/AppIcons/alpnet_official.png",
-                     "LatestVersion":  "2.4.7",
-                     "ReleaseDate":  "9 Aralık 2026",
+                     "LatestVersion":  "2.4.9",
+                     "ReleaseDate":  "19 Aralık 2026",
                      "PackageType":  0,
                      "PreferredHybridMode":  0,
                      "DirectDownloadUrl":  "https://github.com/alphankilicaslan/AlpNet/releases/download/Update/AlpNet.Pulse.exe",
@@ -212,19 +212,28 @@
                                                 "translator",
                                                 "AlpNet"
                                             ],
-                     "CompanionFiles":  [
-                                            {
-                                                "FileName":  "translator.exe",
-                                                "DownloadUrl":  "https://github.com/alphankilicaslan/AlpNet/releases/download/Update/translator.exe",
-                                                "RelativeSubDir":  "",
-                                                "ExpectedSha256":  "",
-                                                "ApproximateSizeBytes":  57225902
-                                            }
-                                        ],
                      "RequiresDotNet9":  true,
                      "HasCustomInstaller":  true,
                      "HybridBadgeText":  "HİBRİT KURULUM (Setup + Doğrudan)",
                      "PatchNotes":  [
+                                        {
+                                            "AppName":  "AlpNet Pulse",
+                                            "AppId":  "alpnet-pulse",
+                                            "AppIconUri":  "",
+                                            "Version":  "2.4.9",
+                                            "ReleaseDate":  "19 Aralık 2026",
+                                            "Title":  "AlpNet Pulse v2.4.9 — Optimizasyon: Disk Temizliği \u0026 Kopya Dosya Bulucu",
+                                            "Tag":  "YENİ ÖZELLİK",
+                                            "Changes":  [
+                                                            "\u0027Oyun Koçu\u0027 sekmesi \u0027Optimizasyon\u0027 oldu; Oyun Koçu aynı sekmede bölüm olarak duruyor.",
+                                                            "Tek tıkla disk taraması: Steam oyunları (son oynama tarihiyle, Steam\u0027in kendi kaldırma yöntemiyle), Ollama modelleri, HuggingFace önbelleği, Temp, tarayıcı önbellekleri, Windows Update önbelleği ve 90 günden eski büyük indirmeler.",
+                                                            "Kopya dosya bulucu: yalnızca bayt bayt aynı dosyalar (boyut → ilk/son 64 KB → tam BLAKE3); silmeden hemen önce yeniden bayt bayt karşılaştırma. Benzer görseller yalnızca bilgi amaçlı gösterilir.",
+                                                            "Güvenlik: Windows, Program Files, AppData, oyun/mod ve proje klasörlerine dokunulmaz; kullanımda olan dosyalar (Restart Manager) ve sabit bağlantılar atlanır; kısayolların gösterdiği kopya korunur.",
+                                                            "Her şey Geri Dönüşüm Kutusu\u0027na taşınır; geçmiş clean_history.json\u0027a yazılır ve \u0027Geri al\u0027 ile geri yüklenir.",
+                                                            "Ağır işler yeni Rust motoru AlpCleanEngine.exe\u0027de (konsol penceresi açmaz)."
+                                                        ],
+                                            "ImageUrl":  null
+                                        },
                                         {
                                             "AppName":  "AlpNet Pulse",
                                             "AppId":  "alpnet-pulse",
@@ -320,10 +329,26 @@
                      "SelectedHybridModeDescription":  "Birleşik Hibrit Mod: Setup ve uygulama dosyalarını AlpTogether içinde otomatik kurar ve doğrular.",
                      "PrimaryButtonText":  "HEMEN YÜKLE",
                      "StateBadgeText":  "BULUTTA MEVCUT",
-                     "ExpectedSha256":  "B12AFD2B9A766092505C66391D09357CE88FF8941A562BB7FECDA838B6C64F28",
-                     "SizeBytes":  25257669,
-                     "DownloadSizeText":  "24,1 MB",
-                     "VersionDisplay":  "Son Surum: v2.4.7  •  24,1 MB"
+                     "ExpectedSha256":  "D198A4BFBD2B5BF329477DD84AC0160C3A94A2006C836988B38717F11B88697F",
+                     "SizeBytes":  27782606,
+                     "DownloadSizeText":  "26,5 MB",
+                     "VersionDisplay":  "Son Surum: v2.4.9  •  26,5 MB",
+                     "CompanionFiles":  [
+                                            {
+                                                "FileName":  "translator.exe",
+                                                "DownloadUrl":  "https://github.com/alphankilicaslan/AlpNet/releases/download/Update/translator.exe",
+                                                "RelativeSubDir":  "",
+                                                "ExpectedSha256":  "",
+                                                "ApproximateSizeBytes":  57225902
+                                            },
+                                            {
+                                                "FileName":  "AlpCleanEngine.exe",
+                                                "DownloadUrl":  "https://github.com/alphankilicaslan/AlpNet/releases/download/Update/AlpCleanEngine.exe",
+                                                "RelativeSubDir":  "",
+                                                "ExpectedSha256":  "09E461B3BEFBBF309C5CBF7658B31A9C3E42384E7E08C4741338578B7C278690",
+                                                "ApproximateSizeBytes":  1883648
+                                            }
+                                        ]
                  },
                  {
                      "Id":  "alpfinans",
