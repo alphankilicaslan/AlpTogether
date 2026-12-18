@@ -1,5 +1,5 @@
 {
-    "CatalogVersion":  "2026.12.19.0156",
+    "CatalogVersion":  "2026.12.19.0159",
     "ClientLatestVersion":  "2.3.16",
     "ClientDownloadUrl":  "https://github.com/alphankilicaslan/AlpTogether/releases/latest/download/AlpTogether.exe",
     "GlobalAnnouncement":  "AlpTogether v2.3.16 yayında! Yeni Rust uygulamaları: AlpSnip (oyunlarda çalışan PrtSc), AlpZip (çift tıkla ayıkla + hızlı kopyalama) ve AlpSearch (Bing\u0027siz anında arama).",
@@ -1262,7 +1262,7 @@
                      "HighlightText":  "ÇİFT TIKLA AYIKLA + PARALEL KOPYALAMA",
                      "AccentColorHex":  "#F59E0B",
                      "IconPackUri":  "pack://application:,,,/Assets/AppIcons/alpzip_official.png",
-                     "LatestVersion":  "1.0.1",
+                     "LatestVersion":  "1.0.2",
                      "ReleaseDate":  "19 Aralık 2026",
                      "PackageType":  1,
                      "PreferredHybridMode":  2,
@@ -1287,6 +1287,20 @@
                      "HasCustomInstaller":  false,
                      "HybridBadgeText":  "DOĞRUDAN PAKET",
                      "PatchNotes":  [
+                                        {
+                                            "AppName":  "AlpZip",
+                                            "AppId":  "alpzip",
+                                            "AppIconUri":  "",
+                                            "Version":  "1.0.2",
+                                            "ReleaseDate":  "19 Aralık 2026",
+                                            "Title":  "AlpZip v1.0.2 — Sessiz Kurulum",
+                                            "Tag":  "DÜZELTME",
+                                            "Changes":  [
+                                                            "Kayıt (--register) tam ekran oyun açıkken veya --quiet ile Ayarlar penceresi açmadan tamamlanır.",
+                                                            "Gizli --crash-test komutu ile çökme kalkanı doğrulanabilir."
+                                                        ],
+                                            "ImageUrl":  null
+                                        },
                                         {
                                             "AppName":  "AlpZip",
                                             "AppId":  "alpzip",
@@ -1335,10 +1349,10 @@
                      "SelectedHybridModeDescription":  "Doğrudan Paket Modu: AlpZip.exe dosyasını doğrudan indirir ve doğrular.",
                      "PrimaryButtonText":  "HEMEN YÜKLE",
                      "StateBadgeText":  "BULUTTA MEVCUT",
-                     "ExpectedSha256":  "48AB39876B80E616EEF5A59C6DD2860BD00B0012D46AEBAC1B50EDBF49F20A12",
-                     "SizeBytes":  4698112,
+                     "ExpectedSha256":  "79364E6BD0D71640E036B406F65A836E680C43014E64DFB8B2426AC9BF00F52D",
+                     "SizeBytes":  4699136,
                      "DownloadSizeText":  "4,5 MB",
-                     "VersionDisplay":  "Son Surum: v1.0.1  •  4,5 MB"
+                     "VersionDisplay":  "Son Surum: v1.0.2  •  4,5 MB"
                  },
                  {
                      "Id":  "alpsearch",
