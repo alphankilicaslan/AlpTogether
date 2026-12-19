@@ -1,8 +1,8 @@
 {
-    "CatalogVersion":  "2026.12.19.0550",
-    "ClientLatestVersion":  "2.3.18",
+    "CatalogVersion":  "2026.12.19.0738",
+    "ClientLatestVersion":  "2.3.19",
     "ClientDownloadUrl":  "https://github.com/alphankilicaslan/AlpTogether/releases/latest/download/AlpTogether.exe",
-    "GlobalAnnouncement":  "AlpTogether v2.3.18: AlpUDF ve AlpZip artık masaüstüne kısayol koymuyor (uygulama içinden eklenebilir). AlpZip sağ tık menüsü düzeltildi.",
+    "GlobalAnnouncement":  "AlpTogether v2.3.19: Üst bar ve duyuru şeridindeki çakışmalar düzeltildi; Katalog Senkron Et butonu sadeleştirildi.",
     "Apps":  [
                  {
                      "Id":  "son-tren",
@@ -32,6 +32,20 @@
                      "HighlightText":  "CO-OP ZOMBİ TREN SAVUNMASI",
                      "SizeBytes":  161490354,
                      "PatchNotes":  [
+                                        {
+                                            "AppName":  "AlpZip",
+                                            "AppId":  "alpzip",
+                                            "AppIconUri":  "",
+                                            "Version":  "1.0.5",
+                                            "ReleaseDate":  "19 Aralık 2026",
+                                            "Title":  "AlpZip v1.0.5 — Sağ Tık Menüsü Düzeltildi",
+                                            "Tag":  "DÜZELTME",
+                                            "Changes":  [
+                                                            "Sağ tık menüsündeki AlpZip komutları artık alt menü yerine doğrudan menüde: Hızlı sıkıştır, Maksimum sıkıştır, AlpZip ile kopyala/taşı/yapıştır.",
+                                                            "Windows 11 menüsünde alt menüye tıklayınca hiçbir şey olmama sorunu giderildi."
+                                                        ],
+                                            "ImageUrl":  null
+                                        },
                                         {
                                             "AppName":  "Son Tren",
                                             "AppId":  "son-tren",
@@ -1414,7 +1428,7 @@
                      "HighlightText":  "ÇİFT TIKLA AYIKLA + PARALEL KOPYALAMA",
                      "AccentColorHex":  "#F59E0B",
                      "IconPackUri":  "pack://application:,,,/Assets/AppIcons/alpzip_official.png",
-                     "LatestVersion":  "1.0.4",
+                     "LatestVersion":  "1.0.5",
                      "ReleaseDate":  "19 Aralık 2026",
                      "PackageType":  1,
                      "PreferredHybridMode":  2,
@@ -1530,10 +1544,10 @@
                      "SelectedHybridModeDescription":  "Doğrudan Paket Modu: AlpZip.exe dosyasını doğrudan indirir ve doğrular.",
                      "PrimaryButtonText":  "HEMEN YÜKLE",
                      "StateBadgeText":  "BULUTTA MEVCUT",
-                     "ExpectedSha256":  "2918ACC1BDD2BC3E8CCD3FA8C33EC1274BA995E51F6B7ED0A20FB6231EC4BE02",
+                     "ExpectedSha256":  "5B6287CF65E1CA545A01C3F8E1DCFA2BA02BFCE3CEC5E50B58AFD2FD6531A927",
                      "SizeBytes":  4710400,
                      "DownloadSizeText":  "4,5 MB",
-                     "VersionDisplay":  "Son Surum: v1.0.4  •  4,5 MB"
+                     "VersionDisplay":  "Son Surum: v1.0.5  •  4,5 MB"
                  },
                  {
                      "Id":  "alpsearch",
