@@ -1110,7 +1110,7 @@
                      "HighlightText":  "0,3 SN AÇILIŞ + A4 SAYFA + PDF/YAZDIR",
                      "AccentColorHex":  "#2563EB",
                      "IconPackUri":  "pack://application:,,,/Assets/AppIcons/alpudf_official.png",
-                     "LatestVersion":  "1.0.2",
+                     "LatestVersion":  "1.0.3",
                      "ReleaseDate":  "18 Aralık 2026",
                      "PackageType":  1,
                      "PreferredHybridMode":  2,
@@ -1211,10 +1211,10 @@
                      "SelectedHybridModeDescription":  "Doğrudan Paket Modu: AlpHandsVR.exe dosyasını doğrudan indirir ve doğrular.",
                      "PrimaryButtonText":  "HEMEN YÜKLE",
                      "StateBadgeText":  "BULUTTA MEVCUT",
-                     "ExpectedSha256":  "20A8689395697176EB2DBDD347FDA70801486136CA14BE89C2A0FE38F281F654",
-                     "SizeBytes":  1273344,
+                     "ExpectedSha256":  "E4D1C191F927DD4DCA9E2BB8F90F796920A9AA40712087B11DF8061DAF8E29E0",
+                     "SizeBytes":  1277440,
                      "DownloadSizeText":  "1,2 MB",
-                     "VersionDisplay":  "Son Surum: v1.0.2  •  1,2 MB"
+                     "VersionDisplay":  "Son Surum: v1.0.3  •  1,2 MB"
                  },
                  {
                      "Id":  "alpsnip",
