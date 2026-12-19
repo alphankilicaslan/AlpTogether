@@ -1,5 +1,5 @@
 {
-    "CatalogVersion":  "2026.12.19.0540",
+    "CatalogVersion":  "2026.12.19.0541",
     "ClientLatestVersion":  "2.3.17",
     "ClientDownloadUrl":  "https://github.com/alphankilicaslan/AlpTogether/releases/latest/download/AlpTogether.exe",
     "GlobalAnnouncement":  "AlpTogether v2.3.18: AlpUDF ve AlpZip artık masaüstüne kısayol koymuyor (uygulama içinden eklenebilir). AlpZip sağ tık menüsü düzeltildi.",
@@ -190,7 +190,7 @@
                      "HighlightText":  "HİBRİT KURULUM DESTEKLİ (AlpNet.Setup.exe + Doğrudan Paket Senkronizasyonu)",
                      "AccentColorHex":  "#1E88E5",
                      "IconPackUri":  "pack://application:,,,/Assets/AppIcons/alpnet_official.png",
-                     "LatestVersion":  "2.4.9",
+                     "LatestVersion":  "2.4.10",
                      "ReleaseDate":  "19 Aralık 2026",
                      "PackageType":  0,
                      "PreferredHybridMode":  0,
@@ -343,10 +343,10 @@
                      "SelectedHybridModeDescription":  "Birleşik Hibrit Mod: Setup ve uygulama dosyalarını AlpTogether içinde otomatik kurar ve doğrular.",
                      "PrimaryButtonText":  "HEMEN YÜKLE",
                      "StateBadgeText":  "BULUTTA MEVCUT",
-                     "ExpectedSha256":  "D198A4BFBD2B5BF329477DD84AC0160C3A94A2006C836988B38717F11B88697F",
-                     "SizeBytes":  27782606,
+                     "ExpectedSha256":  "9948D752C57E770BA92C94EE690D7A8FDFD4CBFCF859A0C3A36284AD9A799D03",
+                     "SizeBytes":  27786704,
                      "DownloadSizeText":  "26,5 MB",
-                     "VersionDisplay":  "Son Surum: v2.4.9  •  26,5 MB",
+                     "VersionDisplay":  "Son Surum: v2.4.10  •  26,5 MB",
                      "CompanionFiles":  [
                                             {
                                                 "FileName":  "translator.exe",
@@ -359,7 +359,7 @@
                                                 "FileName":  "AlpCleanEngine.exe",
                                                 "DownloadUrl":  "https://github.com/alphankilicaslan/AlpNet/releases/download/Update/AlpCleanEngine.exe",
                                                 "RelativeSubDir":  "",
-                                                "ExpectedSha256":  "09E461B3BEFBBF309C5CBF7658B31A9C3E42384E7E08C4741338578B7C278690",
+                                                "ExpectedSha256":  "EF0C3433EC4C42A3112BEC29E9983776447FB1E4D8A779183A39E41768100B0D",
                                                 "ApproximateSizeBytes":  1883648
                                             }
                                         ]
