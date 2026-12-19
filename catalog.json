@@ -1,5 +1,5 @@
 {
-    "CatalogVersion":  "2026.12.19.0230",
+    "CatalogVersion":  "2026.12.19.0301",
     "ClientLatestVersion":  "2.3.17",
     "ClientDownloadUrl":  "https://github.com/alphankilicaslan/AlpTogether/releases/latest/download/AlpTogether.exe",
     "GlobalAnnouncement":  "AlpTogether v2.3.17 yayında! Yeni: tüm Alp uygulamalarının çökmeleri artık otomatik raporlanıyor (AlpSnip, AlpZip, AlpSearch, AlpUDF ve diğerleri).",
@@ -1199,7 +1199,7 @@
                      "HighlightText":  "OYUNDA PRTSC + ANINDA PANO + BÖLGE SEÇİMİ",
                      "AccentColorHex":  "#F43F5E",
                      "IconPackUri":  "pack://application:,,,/Assets/AppIcons/alpsnip_official.png",
-                     "LatestVersion":  "1.0.1",
+                     "LatestVersion":  "1.0.2",
                      "ReleaseDate":  "19 Aralık 2026",
                      "PackageType":  1,
                      "PreferredHybridMode":  2,
@@ -1224,6 +1224,22 @@
                      "HasCustomInstaller":  false,
                      "HybridBadgeText":  "DOĞRUDAN PAKET",
                      "PatchNotes":  [
+                                        {
+                                            "AppName":  "AlpSnip",
+                                            "AppId":  "alpsnip",
+                                            "AppIconUri":  "",
+                                            "Version":  "1.0.2",
+                                            "ReleaseDate":  "19 Aralık 2026",
+                                            "Title":  "AlpSnip v1.0.2 — Daima Çalışan PrtSc",
+                                            "Tag":  "İYİLEŞTİRME",
+                                            "Changes":  [
+                                                            "Ekran görüntüsü artık panoya hem görüntü hem dosya olarak kopyalanır: Discord, WhatsApp ve Gezgin\u0027e doğrudan yapıştırılır.",
+                                                            "Windows klavye kancasını düşürse bile PrtSc yedek yoldan (Raw Input) yakalanır ve kanca otomatik yeniden kurulur.",
+                                                            "Oyunda alınan görüntüler kısa deklanşör sesiyle onaylanır (tepsi menüsünden kapatılabilir).",
+                                                            "Tepsi simgesi varsayılan olarak gizli; AlpSnip arka planda sürekli çalışır. Ayarlar için uygulamayı tekrar açın."
+                                                        ],
+                                            "ImageUrl":  null
+                                        },
                                         {
                                             "AppName":  "AlpSnip",
                                             "AppId":  "alpsnip",
@@ -1272,10 +1288,10 @@
                      "SelectedHybridModeDescription":  "Doğrudan Paket Modu: AlpSnip.exe dosyasını doğrudan indirir ve doğrular.",
                      "PrimaryButtonText":  "HEMEN YÜKLE",
                      "StateBadgeText":  "BULUTTA MEVCUT",
-                     "ExpectedSha256":  "4737CFB06E64FB9DFA53D1E3CB88DC2FEAD42818FA3831E6F8633C2C45E6475B",
-                     "SizeBytes":  3019264,
+                     "ExpectedSha256":  "83D8147F349F17C5F6CF2C1699B61824A56D6E3C596AB2593B6E89F06F1E71C6",
+                     "SizeBytes":  3023872,
                      "DownloadSizeText":  "2,9 MB",
-                     "VersionDisplay":  "Son Surum: v1.0.1  •  2,9 MB"
+                     "VersionDisplay":  "Son Surum: v1.0.2  •  2,9 MB"
                  },
                  {
                      "Id":  "alpzip",
@@ -1312,6 +1328,20 @@
                      "HasCustomInstaller":  false,
                      "HybridBadgeText":  "DOĞRUDAN PAKET",
                      "PatchNotes":  [
+                                        {
+                                            "AppName":  "AlpZip",
+                                            "AppId":  "alpzip",
+                                            "AppIconUri":  "",
+                                            "Version":  "1.0.3",
+                                            "ReleaseDate":  "19 Aralık 2026",
+                                            "Title":  "AlpZip v1.0.3 — Maksimum Sıkıştırma",
+                                            "Tag":  "YENİ",
+                                            "Changes":  [
+                                                            "Varsayılan sıkıştırma artık Maksimum (seviye 9). Hızlı mod ayarlardan seçilebilir.",
+                                                            "Yeni sağ tık seçeneği: \"İçeriği kopyala (yapıştırınca ayıklanır)\". ZIP\u0027i kopyalayın, hedef klasörde Buraya yapıştır deyin; içerik doğrudan oraya çıkar."
+                                                        ],
+                                            "ImageUrl":  null
+                                        },
                                         {
                                             "AppName":  "AlpZip",
                                             "AppId":  "alpzip",
@@ -1414,6 +1444,20 @@
                      "HasCustomInstaller":  false,
                      "HybridBadgeText":  "DOĞRUDAN PAKET",
                      "PatchNotes":  [
+                                        {
+                                            "AppName":  "AlpSearch",
+                                            "AppId":  "alpsearch",
+                                            "AppIconUri":  "",
+                                            "Version":  "1.0.3",
+                                            "ReleaseDate":  "19 Aralık 2026",
+                                            "Title":  "AlpSearch v1.0.3 — Görünmez Arka Plan",
+                                            "Tag":  "İYİLEŞTİRME",
+                                            "Changes":  [
+                                                            "Oturum açılışında tepsi simgesi göstermeden arka planda çalışır; Win+S / Alt+Space her zaman hazır.",
+                                                            "Uygulamayı elle açınca simge ve ayarlar görünür; istenirse her zaman gösterilebilir."
+                                                        ],
+                                            "ImageUrl":  null
+                                        },
                                         {
                                             "AppName":  "AlpSearch",
                                             "AppId":  "alpsearch",
