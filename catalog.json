@@ -1,5 +1,5 @@
 {
-    "CatalogVersion":  "2026.12.19.1613",
+    "CatalogVersion":  "2026.12.19.1620",
     "ClientLatestVersion":  "2.3.19",
     "ClientDownloadUrl":  "https://github.com/alphankilicaslan/AlpTogether/releases/latest/download/AlpTogether.exe",
     "GlobalAnnouncement":  "AlpTogether v2.3.19: Üst bar ve duyuru şeridindeki çakışmalar düzeltildi; Katalog Senkron Et butonu sadeleştirildi.",
@@ -32,6 +32,22 @@
                      "HighlightText":  "CO-OP ZOMBİ TREN SAVUNMASI",
                      "SizeBytes":  161490354,
                      "PatchNotes":  [
+                                        {
+                                            "AppName":  "AlpRar",
+                                            "AppId":  "alpzip",
+                                            "AppIconUri":  "",
+                                            "Version":  "1.0.9",
+                                            "ReleaseDate":  "19 Aralık 2026",
+                                            "Title":  "AlpRar v1.0.9 — Yeni Ad, Arşivin Yerine Klasör",
+                                            "Tag":  "YENİ",
+                                            "Changes":  [
+                                                            "AlpZip\u0027in yeni adı AlpRar.",
+                                                            "Arşivi açınca içerik çıkarılır, arşiv Geri Dönüşüm Kutusu\u0027na gider ve yerini klasör alır. Ayarlardan kapatılabilir.",
+                                                            "Sağ tık: Hızlı sıkıştır ve Maksimum sıkıştır artık her dosyada görünür; boş alana sağ tıkta AlpRar öğesi çıkmaz.",
+                                                            "Sağ tık menüsünde tıklanınca hiçbir şey olmayan \u0027AlpZip \u003e\u0027 grubu kaldırıldı."
+                                                        ],
+                                            "ImageUrl":  null
+                                        },
                                         {
                                             "AppName":  "AlpZip",
                                             "AppId":  "alpzip",
@@ -1461,7 +1477,7 @@
                  },
                  {
                      "Id":  "alpzip",
-                     "Name":  "AlpZip",
+                     "Name":  "AlpRar",
                      "Subtitle":  "Tek Tıkla Ayıkla \u0026 Aç, Hızlı Sıkıştırma ve Hızlı Kopyalama",
                      "Category":  "Sistem \u0026 Yardımcı Araç",
                      "Developer":  "Alphan Kılıçaslan",
@@ -1469,7 +1485,7 @@
                      "HighlightText":  "ÇİFT TIKLA AYIKLA + PARALEL KOPYALAMA",
                      "AccentColorHex":  "#F59E0B",
                      "IconPackUri":  "pack://application:,,,/Assets/AppIcons/alpzip_official.png",
-                     "LatestVersion":  "1.0.8",
+                     "LatestVersion":  "1.0.9",
                      "ReleaseDate":  "19 Aralık 2026",
                      "PackageType":  1,
                      "PreferredHybridMode":  2,
@@ -1585,10 +1601,10 @@
                      "SelectedHybridModeDescription":  "Doğrudan Paket Modu: AlpZip.exe dosyasını doğrudan indirir ve doğrular.",
                      "PrimaryButtonText":  "HEMEN YÜKLE",
                      "StateBadgeText":  "BULUTTA MEVCUT",
-                     "ExpectedSha256":  "42A1C6BF8051383D69DBF80758D7F4451260C47DF96FD2950BA1C043EB1B3C6C",
-                     "SizeBytes":  4738048,
+                     "ExpectedSha256":  "349041BC5ECE08201329AD578FC6E4147181C8CD1EF75C4C492B48C64CB6161A",
+                     "SizeBytes":  4734976,
                      "DownloadSizeText":  "4,5 MB",
-                     "VersionDisplay":  "Son Surum: v1.0.8  •  4,5 MB"
+                     "VersionDisplay":  "Son Surum: v1.0.9  •  4,5 MB"
                  },
                  {
                      "Id":  "alpsearch",
