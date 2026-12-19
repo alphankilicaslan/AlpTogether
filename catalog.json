@@ -1,5 +1,5 @@
 {
-    "CatalogVersion":  "2026.12.19.0542",
+    "CatalogVersion":  "2026.12.19.0550",
     "ClientLatestVersion":  "2.3.18",
     "ClientDownloadUrl":  "https://github.com/alphankilicaslan/AlpTogether/releases/latest/download/AlpTogether.exe",
     "GlobalAnnouncement":  "AlpTogether v2.3.18: AlpUDF ve AlpZip artık masaüstüne kısayol koymuyor (uygulama içinden eklenebilir). AlpZip sağ tık menüsü düzeltildi.",
@@ -1226,7 +1226,7 @@
                      "HighlightText":  "OYUNDA PRTSC + ANINDA PANO + BÖLGE SEÇİMİ",
                      "AccentColorHex":  "#F43F5E",
                      "IconPackUri":  "pack://application:,,,/Assets/AppIcons/alpsnip_official.png",
-                     "LatestVersion":  "1.0.7",
+                     "LatestVersion":  "1.0.8",
                      "ReleaseDate":  "19 Aralık 2026",
                      "PackageType":  1,
                      "PreferredHybridMode":  2,
@@ -1251,6 +1251,20 @@
                      "HasCustomInstaller":  false,
                      "HybridBadgeText":  "DOĞRUDAN PAKET",
                      "PatchNotes":  [
+                                        {
+                                            "AppName":  "AlpSnip",
+                                            "AppId":  "alpsnip",
+                                            "AppIconUri":  "",
+                                            "Version":  "1.0.8",
+                                            "ReleaseDate":  "19 Aralık 2026",
+                                            "Title":  "AlpSnip v1.0.8 — Windows Aracı Artık Açılmıyor",
+                                            "Tag":  "DÜZELTME",
+                                            "Changes":  [
+                                                            "PrtSc basılı tutulunca Windows Ekran Alıntısı Aracı da açılıyordu; düzeltildi.",
+                                                            "Basılı tutup bırakınca seçim ekranı açılır; kısa basış anında tam ekran alır."
+                                                        ],
+                                            "ImageUrl":  null
+                                        },
                                         {
                                             "AppName":  "AlpSnip",
                                             "AppId":  "alpsnip",
@@ -1385,10 +1399,10 @@
                      "SelectedHybridModeDescription":  "Doğrudan Paket Modu: AlpSnip.exe dosyasını doğrudan indirir ve doğrular.",
                      "PrimaryButtonText":  "HEMEN YÜKLE",
                      "StateBadgeText":  "BULUTTA MEVCUT",
-                     "ExpectedSha256":  "768CBB38DB1A5E9DC55B25895BCD8378E0E933039F1981EEDB35FC5C29A582E2",
-                     "SizeBytes":  3026432,
+                     "ExpectedSha256":  "B27CAC5D26230E34486210D1340F4578B90E90B51CCECE4A3B07E64F2AE3D652",
+                     "SizeBytes":  3024896,
                      "DownloadSizeText":  "2,9 MB",
-                     "VersionDisplay":  "Son Surum: v1.0.7  •  2,9 MB"
+                     "VersionDisplay":  "Son Surum: v1.0.8  •  2,9 MB"
                  },
                  {
                      "Id":  "alpzip",
