@@ -1,6 +1,6 @@
 {
-    "CatalogVersion":  "2026.12.19.0541",
-    "ClientLatestVersion":  "2.3.17",
+    "CatalogVersion":  "2026.12.19.0542",
+    "ClientLatestVersion":  "2.3.18",
     "ClientDownloadUrl":  "https://github.com/alphankilicaslan/AlpTogether/releases/latest/download/AlpTogether.exe",
     "GlobalAnnouncement":  "AlpTogether v2.3.18: AlpUDF ve AlpZip artık masaüstüne kısayol koymuyor (uygulama içinden eklenebilir). AlpZip sağ tık menüsü düzeltildi.",
     "Apps":  [
