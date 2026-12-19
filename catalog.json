@@ -1,5 +1,5 @@
 {
-    "CatalogVersion":  "2026.12.19.0301",
+    "CatalogVersion":  "2026.12.19.0303",
     "ClientLatestVersion":  "2.3.17",
     "ClientDownloadUrl":  "https://github.com/alphankilicaslan/AlpTogether/releases/latest/download/AlpTogether.exe",
     "GlobalAnnouncement":  "AlpTogether v2.3.17 yayında! Yeni: tüm Alp uygulamalarının çökmeleri artık otomatik raporlanıyor (AlpSnip, AlpZip, AlpSearch, AlpUDF ve diğerleri).",
@@ -1303,7 +1303,7 @@
                      "HighlightText":  "ÇİFT TIKLA AYIKLA + PARALEL KOPYALAMA",
                      "AccentColorHex":  "#F59E0B",
                      "IconPackUri":  "pack://application:,,,/Assets/AppIcons/alpzip_official.png",
-                     "LatestVersion":  "1.0.2",
+                     "LatestVersion":  "1.0.3",
                      "ReleaseDate":  "19 Aralık 2026",
                      "PackageType":  1,
                      "PreferredHybridMode":  2,
@@ -1404,10 +1404,10 @@
                      "SelectedHybridModeDescription":  "Doğrudan Paket Modu: AlpZip.exe dosyasını doğrudan indirir ve doğrular.",
                      "PrimaryButtonText":  "HEMEN YÜKLE",
                      "StateBadgeText":  "BULUTTA MEVCUT",
-                     "ExpectedSha256":  "79364E6BD0D71640E036B406F65A836E680C43014E64DFB8B2426AC9BF00F52D",
-                     "SizeBytes":  4699136,
+                     "ExpectedSha256":  "B14E28B41E3CC28E2AFE78DC0B6CC6BFAF9514D1992DC1912E628A48FCC5BD29",
+                     "SizeBytes":  4702208,
                      "DownloadSizeText":  "4,5 MB",
-                     "VersionDisplay":  "Son Surum: v1.0.2  •  4,5 MB"
+                     "VersionDisplay":  "Son Surum: v1.0.3  •  4,5 MB"
                  },
                  {
                      "Id":  "alpsearch",
