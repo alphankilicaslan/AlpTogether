@@ -1,5 +1,5 @@
 {
-    "CatalogVersion":  "2026.12.19.0431",
+    "CatalogVersion":  "2026.12.19.0441",
     "ClientLatestVersion":  "2.3.17",
     "ClientDownloadUrl":  "https://github.com/alphankilicaslan/AlpTogether/releases/latest/download/AlpTogether.exe",
     "GlobalAnnouncement":  "AlpTogether v2.3.17 yayında! Yeni: tüm Alp uygulamalarının çökmeleri artık otomatik raporlanıyor (AlpSnip, AlpZip, AlpSearch, AlpUDF ve diğerleri).",
@@ -1199,7 +1199,7 @@
                      "HighlightText":  "OYUNDA PRTSC + ANINDA PANO + BÖLGE SEÇİMİ",
                      "AccentColorHex":  "#F43F5E",
                      "IconPackUri":  "pack://application:,,,/Assets/AppIcons/alpsnip_official.png",
-                     "LatestVersion":  "1.0.5",
+                     "LatestVersion":  "1.0.6",
                      "ReleaseDate":  "19 Aralık 2026",
                      "PackageType":  1,
                      "PreferredHybridMode":  2,
@@ -1224,6 +1224,20 @@
                      "HasCustomInstaller":  false,
                      "HybridBadgeText":  "DOĞRUDAN PAKET",
                      "PatchNotes":  [
+                                        {
+                                            "AppName":  "AlpSnip",
+                                            "AppId":  "alpsnip",
+                                            "AppIconUri":  "",
+                                            "Version":  "1.0.6",
+                                            "ReleaseDate":  "19 Aralık 2026",
+                                            "Title":  "AlpSnip v1.0.6 — Oyunu Bölmeyen Seçim",
+                                            "Tag":  "DÜZELTME",
+                                            "Changes":  [
+                                                            "Tam ekran oyunda PrtSc basılı tutulunca oyun artık küçülmez: kare anında dondurulup kaydedilir, ekranda hiçbir şey açılmaz.",
+                                                            "Oyundan çıkınca veya Alt+Tab yapınca aynı kare üzerinde seçim ekranı açılır; istediğin alanı kırp, Esc ile atla."
+                                                        ],
+                                            "ImageUrl":  null
+                                        },
                                         {
                                             "AppName":  "AlpSnip",
                                             "AppId":  "alpsnip",
@@ -1330,10 +1344,10 @@
                      "SelectedHybridModeDescription":  "Doğrudan Paket Modu: AlpSnip.exe dosyasını doğrudan indirir ve doğrular.",
                      "PrimaryButtonText":  "HEMEN YÜKLE",
                      "StateBadgeText":  "BULUTTA MEVCUT",
-                     "ExpectedSha256":  "AAD09AC35D865E64BFC68F3CB4344525266EA0239C5633E54AD036070DAD5F32",
-                     "SizeBytes":  3024896,
+                     "ExpectedSha256":  "547BE5C97D233310A7B9BF95AD5074F8C5946AF9AB0597E50DA24A4BC953F955",
+                     "SizeBytes":  3031040,
                      "DownloadSizeText":  "2,9 MB",
-                     "VersionDisplay":  "Son Surum: v1.0.5  •  2,9 MB"
+                     "VersionDisplay":  "Son Surum: v1.0.6  •  2,9 MB"
                  },
                  {
                      "Id":  "alpzip",
