@@ -1,5 +1,5 @@
 {
-    "CatalogVersion":  "2026.12.19.1625",
+    "CatalogVersion":  "2026.12.19.1711",
     "ClientLatestVersion":  "2.3.19",
     "ClientDownloadUrl":  "https://github.com/alphankilicaslan/AlpTogether/releases/latest/download/AlpTogether.exe",
     "GlobalAnnouncement":  "AlpTogether v2.3.19: Üst bar ve duyuru şeridindeki çakışmalar düzeltildi; Katalog Senkron Et butonu sadeleştirildi.",
@@ -32,6 +32,21 @@
                      "HighlightText":  "CO-OP ZOMBİ TREN SAVUNMASI",
                      "SizeBytes":  161490354,
                      "PatchNotes":  [
+                                        {
+                                            "AppName":  "AlpRar",
+                                            "AppId":  "alpzip",
+                                            "AppIconUri":  "",
+                                            "Version":  "1.0.11",
+                                            "ReleaseDate":  "19 Aralık 2026",
+                                            "Title":  "AlpRar v1.0.11 — Sağ Tık Menüsü Baştan Yazıldı",
+                                            "Tag":  "DÜZELTME",
+                                            "Changes":  [
+                                                            "Sağ tıkta tek bir \"AlpRar\" öğesi var; tıklayınca seçenekler AlpRar\u0027ın kendi menüsünde açılır ve her seferinde çalışır.",
+                                                            "Dosya ve klasörde: Hızlı sıkıştır, Maksimum sıkıştır, Hızlı kopyala, Hızlı taşı. Arşivde ayrıca: Buraya ayıkla, Klasöre ayıkla, İçeriği kopyala.",
+                                                            "Boş alana ve masaüstüne sağ tıkta AlpRar görünmez."
+                                                        ],
+                                            "ImageUrl":  null
+                                        },
                                         {
                                             "AppName":  "AlpRar",
                                             "AppId":  "alpzip",
@@ -1498,7 +1513,7 @@
                      "HighlightText":  "ÇİFT TIKLA AYIKLA + PARALEL KOPYALAMA",
                      "AccentColorHex":  "#F59E0B",
                      "IconPackUri":  "pack://application:,,,/Assets/AppIcons/alpzip_official.png",
-                     "LatestVersion":  "1.0.10",
+                     "LatestVersion":  "1.0.11",
                      "ReleaseDate":  "19 Aralık 2026",
                      "PackageType":  1,
                      "PreferredHybridMode":  2,
@@ -1614,10 +1629,10 @@
                      "SelectedHybridModeDescription":  "Doğrudan Paket Modu: AlpZip.exe dosyasını doğrudan indirir ve doğrular.",
                      "PrimaryButtonText":  "HEMEN YÜKLE",
                      "StateBadgeText":  "BULUTTA MEVCUT",
-                     "ExpectedSha256":  "694495069DA2A479565AB6CE0CC26EEA2ED5D84172EA12ABA76F5FF9CCF8B19F",
-                     "SizeBytes":  4734976,
+                     "ExpectedSha256":  "697710A212AED5463D496B9174D02610E778A9D0F7A37A8B238FD77560850490",
+                     "SizeBytes":  4736512,
                      "DownloadSizeText":  "4,5 MB",
-                     "VersionDisplay":  "Son Surum: v1.0.10  •  4,5 MB"
+                     "VersionDisplay":  "Son Surum: v1.0.11  •  4,5 MB"
                  },
                  {
                      "Id":  "alpsearch",
