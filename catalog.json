@@ -1,9 +1,9 @@
 {
-  "CatalogVersion": "2026.12.22.2115",
-  "FirebaseWebApiKey": "",
-  "ClientLatestVersion": "2.3.19",
+  "CatalogVersion": "2026.12.24.0300",
+  "FirebaseWebApiKey": "AIzaSyAY6r5PBKqL_pe7p1xrwQAnjl2RVMdh9Ck",
+  "ClientLatestVersion": "2.3.20",
   "ClientDownloadUrl": "https://github.com/alphankilicaslan/AlpTogether/releases/latest/download/AlpTogether.exe",
-  "GlobalAnnouncement": "AlpTogether v2.3.19: Üst bar ve duyuru şeridindeki çakışmalar düzeltildi; Katalog Senkron Et butonu sadeleştirildi.",
+  "GlobalAnnouncement": "AlpTogether v2.3.20: Çevrimiçi durum ve uygulama sürümleri için kullanıcı listesi güncellendi.",
   "Apps": [
     {
       "Id": "son-tren",
