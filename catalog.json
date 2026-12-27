@@ -1,5 +1,5 @@
 {
-  "CatalogVersion": "2026.12.27.1706",
+  "CatalogVersion": "2026.12.27.1752",
   "FirebaseWebApiKey": "AIzaSyAY6r5PBKqL_pe7p1xrwQAnjl2RVMdh9Ck",
   "ClientLatestVersion": "2.3.20",
   "ClientDownloadUrl": "https://github.com/alphankilicaslan/AlpTogether/releases/latest/download/AlpTogether.exe",
@@ -702,7 +702,7 @@
       "HighlightText": "GERÇEK ZAMANLI SUNUCU TAKİBİ VE AKILLI ANAHTAR YÖNETİMİ",
       "AccentColorHex": "#D84315",
       "IconPackUri": "pack://application:,,,/Assets/AppIcons/alprust_official.png",
-      "LatestVersion": "1.2.4",
+      "LatestVersion": "1.2.5",
       "ReleaseDate": "27 Aralık 2026",
       "PackageType": 1,
       "PreferredHybridMode": 2,
@@ -727,6 +727,21 @@
       "HasCustomInstaller": false,
       "HybridBadgeText": "DOĞRUDAN PAKET",
       "PatchNotes": [
+        {
+          "AppName": "AlpRust+",
+          "AppId": "alprust-plus",
+          "AppIconUri": "",
+          "Version": "1.2.5",
+          "ReleaseDate": "27 Aralık 2026",
+          "Title": "AlpRust+ v1.2.5 — İlk kurulumda Steam girişi",
+          "Tag": "DÜZELTME",
+          "Changes": [
+            "İlk kurulumda Steam girişinden sonra tekrar giriş istenmesine yol açan hata düzeltildi. Oturum artık önceden oluşturulmuş bir FCM dosyası gerektirmiyor.",
+            "FCM kurulmamışsa eşleştirme istekleri Rust+ bildirim geçmişinden düzenli olarak kontrol edilir. Bu modda anlık bildirimler kullanılamaz.",
+            "Önceki sürümde giriş yapamadıysanız uygulamayı tamamen kapatın, güncelleyin ve Steam ile yeniden giriş yapın."
+          ],
+          "ImageUrl": null
+        },
         {
           "AppName": "AlpRust+",
           "AppId": "alprust-plus",
@@ -808,10 +823,10 @@
       "SelectedHybridModeDescription": "Birleşik Hibrit Mod: Setup ve uygulama dosyalarını AlpTogether içinde otomatik kurar ve doğrular.",
       "PrimaryButtonText": "HEMEN YÜKLE",
       "StateBadgeText": "BULUTTA MEVCUT",
-      "ExpectedSha256": "5F3381B8314D8C10F115E9229D733283EDB44D247EA0C3BAA6D35D2FFB44A770",
-      "SizeBytes": 18221056,
-      "DownloadSizeText": "17,4 MB",
-      "VersionDisplay": "Son Surum: v1.2.4  •  17,4 MB"
+      "ExpectedSha256": "3EB678AEE2E676CC595D630C6C6DE8E1BD19BA4E4693BC49A286C9DDF9C28785",
+      "SizeBytes": 18158080,
+      "DownloadSizeText": "17,3 MB",
+      "VersionDisplay": "Son Surum: v1.2.5  •  17,3 MB"
     },
     {
       "Id": "alplingo",
