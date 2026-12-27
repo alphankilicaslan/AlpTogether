@@ -1,5 +1,5 @@
 {
-  "CatalogVersion": "2026.12.24.0300",
+  "CatalogVersion": "2026.12.27.1706",
   "FirebaseWebApiKey": "AIzaSyAY6r5PBKqL_pe7p1xrwQAnjl2RVMdh9Ck",
   "ClientLatestVersion": "2.3.20",
   "ClientDownloadUrl": "https://github.com/alphankilicaslan/AlpTogether/releases/latest/download/AlpTogether.exe",
@@ -702,8 +702,8 @@
       "HighlightText": "GERÇEK ZAMANLI SUNUCU TAKİBİ VE AKILLI ANAHTAR YÖNETİMİ",
       "AccentColorHex": "#D84315",
       "IconPackUri": "pack://application:,,,/Assets/AppIcons/alprust_official.png",
-      "LatestVersion": "1.2.3",
-      "ReleaseDate": "22 Aralık 2026",
+      "LatestVersion": "1.2.4",
+      "ReleaseDate": "27 Aralık 2026",
       "PackageType": 1,
       "PreferredHybridMode": 2,
       "DirectDownloadUrl": "https://github.com/alphankilicaslan/AlpRustPlus/releases/latest/download/AlpRust+.exe",
@@ -727,6 +727,26 @@
       "HasCustomInstaller": false,
       "HybridBadgeText": "DOĞRUDAN PAKET",
       "PatchNotes": [
+        {
+          "AppName": "AlpRust+",
+          "AppId": "alprust-plus",
+          "AppIconUri": "",
+          "Version": "1.2.4",
+          "ReleaseDate": "27 Aralık 2026",
+          "Title": "AlpRust+ v1.2.4 — TC ve takım otomasyonları",
+          "Tag": "GÜNCELLEME",
+          "Changes": [
+            "Steam oturumunu kapatma, yeniden giriş ve bildirim isteklerine bekleme süresi eklendi.",
+            "Sabit CCTV, hareketli PTZ ve taret kodları kaydedilebilir. Sunucu izin verdiğinde PTZ yön ve zoom düğmeleri kullanılabilir.",
+            "Sunucu görselleri yerel olarak saklanıyor. Sunucu seçimi ve silme ekranı yenilendi.",
+            "TC bakım süresi, kaynak eşikleri ve örnek içerik ana sayfaya eklendi.",
+            "TC içeriğinde ve gelişmiş kaynak eşiklerinde odun, taş, metal parçaları ve yüksek kalite metal ikonları gösteriliyor.",
+            "TC, takım üyesinin ölümü ve kayıtlı cihaz konumuna yakınlık için otomasyonlar eklendi. Mevcut kuralları etkinleştirmek için düzenleyip kaydedin.",
+            "Eşleştirme bildirimleri ve takım takibi iyileştirildi.",
+            "Rust+ oturumu reddedilirse ana sayfadan Steam ile yeniden giriş yapın. Canlı eşleştirme, takım, harita, kamera yayını ve TC takibi son sürümde oyun sunucusuyla doğrulanamadı."
+          ],
+          "ImageUrl": null
+        },
         {
           "AppName": "AlpRust+",
           "AppId": "alprust-plus",
@@ -788,10 +808,10 @@
       "SelectedHybridModeDescription": "Birleşik Hibrit Mod: Setup ve uygulama dosyalarını AlpTogether içinde otomatik kurar ve doğrular.",
       "PrimaryButtonText": "HEMEN YÜKLE",
       "StateBadgeText": "BULUTTA MEVCUT",
-      "ExpectedSha256": "DDEE16724C7CD0470A927E0402F99C0961AFBE30F9F488D90615127510CCC70A",
-      "SizeBytes": 9290240,
-      "DownloadSizeText": "8,9 MB",
-      "VersionDisplay": "Son Surum: v1.2.3  •  8,9 MB"
+      "ExpectedSha256": "5F3381B8314D8C10F115E9229D733283EDB44D247EA0C3BAA6D35D2FFB44A770",
+      "SizeBytes": 18221056,
+      "DownloadSizeText": "17,4 MB",
+      "VersionDisplay": "Son Surum: v1.2.4  •  17,4 MB"
     },
     {
       "Id": "alplingo",
