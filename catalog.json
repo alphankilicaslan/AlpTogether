@@ -1,5 +1,5 @@
 {
-  "CatalogVersion": "2026.12.27.1752",
+  "CatalogVersion": "2027.01.02.0346",
   "FirebaseWebApiKey": "AIzaSyAY6r5PBKqL_pe7p1xrwQAnjl2RVMdh9Ck",
   "ClientLatestVersion": "2.3.20",
   "ClientDownloadUrl": "https://github.com/alphankilicaslan/AlpTogether/releases/latest/download/AlpTogether.exe",
@@ -702,8 +702,8 @@
       "HighlightText": "GERÇEK ZAMANLI SUNUCU TAKİBİ VE AKILLI ANAHTAR YÖNETİMİ",
       "AccentColorHex": "#D84315",
       "IconPackUri": "pack://application:,,,/Assets/AppIcons/alprust_official.png",
-      "LatestVersion": "1.2.5",
-      "ReleaseDate": "27 Aralık 2026",
+      "LatestVersion": "1.2.8",
+      "ReleaseDate": "2 Ocak 2027",
       "PackageType": 1,
       "PreferredHybridMode": 2,
       "DirectDownloadUrl": "https://github.com/alphankilicaslan/AlpRustPlus/releases/latest/download/AlpRust+.exe",
@@ -727,6 +727,23 @@
       "HasCustomInstaller": false,
       "HybridBadgeText": "DOĞRUDAN PAKET",
       "PatchNotes": [
+        {
+          "AppName": "AlpRust+",
+          "AppId": "alprust-plus",
+          "AppIconUri": "",
+          "Version": "1.2.8",
+          "ReleaseDate": "2 Ocak 2027",
+          "Title": "AlpRust+ v1.2.8 — Bağlantı, profil ve gizlilik düzeltmeleri",
+          "Tag": "DÜZELTME",
+          "Changes": [
+            "Uygulama açılırken oyun sunucusuna otomatik bağlanmaz. Sunucuyu seçin ve Sunucuya Bağlan düğmesini kullanın.",
+            "Bildirim geçmişinin periyodik sorgusu kaldırıldı. Geçmişi görmek için bildirim zilini açın. Anlık bildirimler yapılandırılmışsa dinleyici çalışmaya devam eder.",
+            "HTTP 403, 423 veya 429 yanıtında Rust+ istekleri oturum boyunca durur. Sunucunun belirttiği bekleme süresi yeniden başlatmada da korunur.",
+            "Profil ve ayar kayıtları daha güvenli yazılır. Son profilin silinmesi ve gruplardaki NumPad atamaları düzeltildi.",
+            "İsteğe bağlı Steam Web API anahtarı artık otomatik alınmaz. Elle girilen anahtar yalnızca açık oturumda tutulur. Önceki yerel kopya ilk açılışta tarayıcı depolamasından kaldırılır."
+          ],
+          "ImageUrl": null
+        },
         {
           "AppName": "AlpRust+",
           "AppId": "alprust-plus",
@@ -823,10 +840,10 @@
       "SelectedHybridModeDescription": "Birleşik Hibrit Mod: Setup ve uygulama dosyalarını AlpTogether içinde otomatik kurar ve doğrular.",
       "PrimaryButtonText": "HEMEN YÜKLE",
       "StateBadgeText": "BULUTTA MEVCUT",
-      "ExpectedSha256": "3EB678AEE2E676CC595D630C6C6DE8E1BD19BA4E4693BC49A286C9DDF9C28785",
-      "SizeBytes": 18158080,
-      "DownloadSizeText": "17,3 MB",
-      "VersionDisplay": "Son Surum: v1.2.5  •  17,3 MB"
+      "ExpectedSha256": "C75CE6B5BF97A91FCC165C09E3AA45FEBB88276C364B40AE18BC0C9CF1CE4F1C",
+      "SizeBytes": 18257920,
+      "DownloadSizeText": "17,4 MB",
+      "VersionDisplay": "Son Surum: v1.2.8  •  17,4 MB"
     },
     {
       "Id": "alplingo",
